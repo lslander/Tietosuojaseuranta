@@ -4,7 +4,23 @@
 <link>https://lslander.github.io/Tietosuojaseuranta/</link>
 <description>Tietosuoja, teknologia ja datasääntely</description>
 <language>fi</language>
-<lastBuildDate>Fri, 27 Nov 2026 15:01:37 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 16:53:43 +0000</lastBuildDate>
+<item>
+<title>EU-komissio: Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation</title>
+<link>https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging</link>
+<guid isPermaLink="true">https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging</guid>
+<pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
+<description>Anonymous (not verified) Mon, 11/30/2026 - 09:11 The European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action mechanisms and internal complaints handling systems, as required by the Digital Services Act (DSA). These mechanisms are essential to ensuring users can effectively exercise their rights online, especially thei</description>
+<category>Datasääntely</category>
+</item>
+<item>
+<title>IAPP: The ADM moment: Why privacy law, not AI law, will govern AI agents</title>
+<link>https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents</link>
+<guid isPermaLink="true">https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents</guid>
+<pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
+<description></description>
+<category>Tietosuoja</category>
+</item>
 <item>
 <title>Säädöskokoelma: 1067/2026, Laki henkilötietojen käsittelystä Tullissa annetun lain 23 §:n muuttamisesta</title>
 <link>https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1067</link>
@@ -624,21 +640,5 @@
 <pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
 <description>Kyberkestävyyssäädös parantaa verkkolaitteiden käyttäjän asemaa ja helpottaa verkkolaitteiden turvallista ylläpitoa. Uuden säädöksen myötä valmistajalla on vastuu seurata ja tiedottaa laitteiden haavoittuvuudesta. Verkon reunalaitteiden ylläpitoon ja hallintaan uudistus on tervetullut parannus. Elokuun kybersää kertoo sateisesta kybermaisemasta.</description>
 <category>Kyberturvallisuus</category>
-</item>
-<item>
-<title>Säädöskokoelma: 833/2026, Laki henkilötietojen käsittelystä Rajavartiolaitoksessa annetun lain 50 §:n muuttamisesta</title>
-<link>https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/833</link>
-<guid isPermaLink="true">https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/833</guid>
-<pubDate>Thu, 10 Sep 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Tietosuoja</category>
-</item>
-<item>
-<title>Säädöskokoelma: 831/2026, Laki henkilötietojen käsittelystä Tullissa annetun lain 35 §:n muuttamisesta</title>
-<link>https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/831</link>
-<guid isPermaLink="true">https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/831</guid>
-<pubDate>Thu, 10 Sep 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Tietosuoja</category>
 </item>
 </channel></rss>

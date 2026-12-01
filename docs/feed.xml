@@ -4,7 +4,59 @@
 <link>https://lslander.github.io/Tietosuojaseuranta/</link>
 <description>Tietosuoja, teknologia ja datasääntely</description>
 <language>fi</language>
-<lastBuildDate>Mon, 30 Nov 2026 16:53:43 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 23:50:08 +0000</lastBuildDate>
+<item>
+<title>Kyberturvallisuuskeskus: Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus</title>
+<link>https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-41?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</link>
+<guid isPermaLink="true">https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-41?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</guid>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<description>Shibboleth Service Provider tunnistautumispalvelun OpenSAML-kirjastossa on havaittu tunnistautumisen ohittamisen mahdollistava kriittinen haavoittuvuus. Kyberturvallisuuskeskus suosittelee että Shibboleth OpenSAML-kirjastoa käyttävien tunnistautumispalveluiden ylläpitäjät päivittävät välittömästi palvelun uusimpaan versioon.</description>
+<category>Kyberturvallisuus</category>
+</item>
+<item>
+<title>EDPS: News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more</title>
+<link>https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users</guid>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+<category>Tietosuoja</category>
+</item>
+<item>
+<title>EDPS: EDPS publishes Opinion on EU KIDS Act</title>
+<link>https://www.edps.europa.eu/index.php/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/index.php/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act</guid>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+</item>
+<item>
+<title>EDPS: New EDPS Newsletter out now</title>
+<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now</guid>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+</item>
+<item>
+<title>EDPS: Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam</title>
+<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam</guid>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+<category>Tietosuoja</category>
+</item>
+<item>
+<title>EDPS: New Opinion: EU-Interpol cooperation requires effective safeguards</title>
+<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/new-opinion-eu-interpol-cooperation-requires-effective-safeguards</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/new-opinion-eu-interpol-cooperation-requires-effective-safeguards</guid>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+</item>
+<item>
+<title>EDPS: Blog post on our collaboration with Oxford’s Institute for Ethics in AI</title>
+<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/blog-post-our-collaboration-oxfords-institute-ethics-ai</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/blog-post-our-collaboration-oxfords-institute-ethics-ai</guid>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+</item>
 <item>
 <title>EU-komissio: Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation</title>
 <link>https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging</link>
@@ -30,7 +82,7 @@
 <category>Tietosuoja</category>
 </item>
 <item>
-<title>Säädöskokoelma: 1066/2026, Laki henkilötietojen käsittelystä Rajavartiolaitoksessa annetun lain 35 §:n muuttamisesta</title>
+<title>Säädöskokoelma: 1066/2026, Laki henkilötietojen käsittelystä Rajavartiolai</title>
 <link>https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1066</link>
 <guid isPermaLink="true">https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1066</guid>
 <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
@@ -78,7 +130,7 @@
 <category>Tietosuoja</category>
 </item>
 <item>
-<title>Edilex: Tietosuojan maailmankokous: tietosuojaviranomaisilta suosituksia tekoälyagenteista ja tekoälyn käytöstä opetuksessa</title>
+<title>Edilex: Tietosuojan maailmankokous: tietosuojaviranomaisilta suosituksia tekoälyagenteista ja tekoälyn käytöstä opetuksessa Tietosuojaviranomaiset ovat antaneet tietosuojan maailmankokouksessa Brysselissä 16.</title>
 <link>https://www.edilex.fi/uutiset/104096</link>
 <guid isPermaLink="true">https://www.edilex.fi/uutiset/104096</guid>
 <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
@@ -103,27 +155,12 @@
 <category>Tietosuoja</category>
 </item>
 <item>
-<title>EDPS: &#x27;Shaping the future of data protection: EDPS and DPOs meet in Amsterdam&#x27;</title>
-<link>https://www.edps.europa.eu/press-publications/press-news/blog/shaping-future-data-protection-edps-and-dpos-meet-amsterdam_en</link>
-<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/blog/shaping-future-data-protection-edps-and-dpos-meet-amsterdam_en</guid>
-<pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
+<title>IAPP: The Garante&#x27;s recent 805M euro sanction on the ePrivacy Directive</title>
+<link>https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive</link>
+<guid isPermaLink="true">https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive</guid>
+<pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
 <description></description>
 <category>Tietosuoja</category>
-</item>
-<item>
-<title>EDPS: Shaping the future of data protection: EDPS and DPOs meet in Amsterdam</title>
-<link>https://www.edps.europa.eu/press-publications/press-news/blog/shaping-future-data-protection-edps-and-dpos-meet-amsterdam</link>
-<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/blog/shaping-future-data-protection-edps-and-dpos-meet-amsterdam</guid>
-<pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Tietosuoja</category>
-</item>
-<item>
-<title>EDPS: Blog post on our collaboration with Oxford’s Institute for Ethics in AI</title>
-<link>https://www.edps.europa.eu/press-publications/press-news/blog/philosophy-meets-ai-policy-launching-our-collaboration-oxfords-institute-ethics-ai_en</link>
-<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/blog/philosophy-meets-ai-policy-launching-our-collaboration-oxfords-institute-ethics-ai_en</guid>
-<pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-<description></description>
 </item>
 <item>
 <title>Kyberturvallisuuskeskus: GL.iNetin pilvipalveluun kohdistunut toimitusketjuhyökkäys, altistanut käyttäjien laitteet haitalliselle koodille</title>
@@ -599,46 +636,5 @@
 <pubDate>Wed, 23 Sep 2026 09:00:00 +0000</pubDate>
 <description></description>
 <category>Tietosuoja</category>
-</item>
-<item>
-<title>TSV: Tietosuojavaltuutettu antoi uuden päätöksen koulujen sähköistä opetusalustaa koskevassa asiassa</title>
-<link>https://tietosuoja.fi/-/tietosuojavaltuutettu-antoi-uuden-paatoksen-koulujen-sahkoista-opetusalustaa-koskevassa-asiassa</link>
-<guid isPermaLink="true">https://tietosuoja.fi/-/tietosuojavaltuutettu-antoi-uuden-paatoksen-koulujen-sahkoista-opetusalustaa-koskevassa-asiassa</guid>
-<pubDate>Tue, 22 Sep 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Tietosuoja</category>
-</item>
-<item>
-<title>ENISA: Exploring the evolution of the cyber threat landscape: How dependencies weaken our digital resilience</title>
-<link>https://www.enisa.europa.eu/news/exploring-the-evolution-of-the-cyber-threat-landscape-how-dependencies-weaken-our-digital-resilience</link>
-<guid isPermaLink="true">https://www.enisa.europa.eu/news/exploring-the-evolution-of-the-cyber-threat-landscape-how-dependencies-weaken-our-digital-resilience</guid>
-<pubDate>Tue, 22 Sep 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Kyberturvallisuus</category>
-</item>
-<item>
-<title>EDPB: EDPB harmonises fining methodology and adopts final DSA-GDPR guidelines</title>
-<link>https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en</link>
-<guid isPermaLink="true">https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en</guid>
-<pubDate>Mon, 21 Sep 2026 09:00:00 +0000</pubDate>
-<description>ikerinar Mon, 21/09/2026 - 11:42</description>
-<category>Tietosuoja</category>
-<category>Datasääntely</category>
-</item>
-<item>
-<title>Kyberturvallisuuskeskus: Kyberturvallisuuskeskuksen viikkokatsaus – 38/2026</title>
-<link>https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-382026?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</link>
-<guid isPermaLink="true">https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-382026?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</guid>
-<pubDate>Fri, 18 Sep 2026 09:00:00 +0000</pubDate>
-<description>Tällä viikolla kerromme toimitusjohtajahuijauksista sekä toivotamme teidät tervetulleiksi GovCyber Finland 2026 -seminaariin. Lisäksi käsittelemme ClickFix-haittaohjelmailmiötä sekä Digi- ja väestötietoviraston vuoden 2026 Digiturvabarometria. Lopuksi tutustumme ajankohtaisiin huijauksiin ja viikolla julkaistuihin haavoittuvuustiedotteisiin.</description>
-<category>Kyberturvallisuus</category>
-</item>
-<item>
-<title>Kyberturvallisuuskeskus: Kyberturvallisuuskeskuksen viikkokatsaus – 37/2026</title>
-<link>https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-372026?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</link>
-<guid isPermaLink="true">https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-372026?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</guid>
-<pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
-<description>Kyberkestävyyssäädös parantaa verkkolaitteiden käyttäjän asemaa ja helpottaa verkkolaitteiden turvallista ylläpitoa. Uuden säädöksen myötä valmistajalla on vastuu seurata ja tiedottaa laitteiden haavoittuvuudesta. Verkon reunalaitteiden ylläpitoon ja hallintaan uudistus on tervetullut parannus. Elokuun kybersää kertoo sateisesta kybermaisemasta.</description>
-<category>Kyberturvallisuus</category>
 </item>
 </channel></rss>

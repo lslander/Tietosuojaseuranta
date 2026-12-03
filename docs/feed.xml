@@ -4,42 +4,41 @@
 <link>https://lslander.github.io/Tietosuojaseuranta/</link>
 <description>Tietosuoja, teknologia ja datasääntely</description>
 <language>fi</language>
-<lastBuildDate>Tue, 01 Dec 2026 23:50:08 +0000</lastBuildDate>
-<item>
-<title>Kyberturvallisuuskeskus: Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus</title>
-<link>https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-41?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</link>
-<guid isPermaLink="true">https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-41?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</guid>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-<description>Shibboleth Service Provider tunnistautumispalvelun OpenSAML-kirjastossa on havaittu tunnistautumisen ohittamisen mahdollistava kriittinen haavoittuvuus. Kyberturvallisuuskeskus suosittelee että Shibboleth OpenSAML-kirjastoa käyttävien tunnistautumispalveluiden ylläpitäjät päivittävät välittömästi palvelun uusimpaan versioon.</description>
-<category>Kyberturvallisuus</category>
-</item>
+<lastBuildDate>Thu, 03 Dec 2026 05:06:46 +0000</lastBuildDate>
 <item>
 <title>EDPS: News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more</title>
 <link>https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users</link>
 <guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users</guid>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
 <description></description>
 <category>Tietosuoja</category>
 </item>
 <item>
 <title>EDPS: EDPS publishes Opinion on EU KIDS Act</title>
-<link>https://www.edps.europa.eu/index.php/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act</link>
-<guid isPermaLink="true">https://www.edps.europa.eu/index.php/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act</guid>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act</guid>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+</item>
+<item>
+<title>EDPS: International Organisations Workshop 2026: Supervisor&#x27;s blog post</title>
+<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post</guid>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
 <description></description>
 </item>
 <item>
 <title>EDPS: New EDPS Newsletter out now</title>
 <link>https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now</link>
 <guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now</guid>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
 <description></description>
 </item>
 <item>
 <title>EDPS: Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam</title>
 <link>https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam</link>
 <guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam</guid>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
 <description></description>
 <category>Tietosuoja</category>
 </item>
@@ -47,15 +46,41 @@
 <title>EDPS: New Opinion: EU-Interpol cooperation requires effective safeguards</title>
 <link>https://www.edps.europa.eu/press-publications/press-news/news/2026/new-opinion-eu-interpol-cooperation-requires-effective-safeguards</link>
 <guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/new-opinion-eu-interpol-cooperation-requires-effective-safeguards</guid>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
 <description></description>
 </item>
 <item>
-<title>EDPS: Blog post on our collaboration with Oxford’s Institute for Ethics in AI</title>
-<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/blog-post-our-collaboration-oxfords-institute-ethics-ai</link>
-<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/blog-post-our-collaboration-oxfords-institute-ethics-ai</guid>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<title>EUT: T-454/24 GB v European Investment Bank (tuomio (unionin yleinen tuomioistuin))</title>
+<link>https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024TJ0454</link>
+<guid isPermaLink="true">https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024TJ0454</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+<description>Civil service – EIB staff – Dignity at Work Policy – Psychological harassment – Investigation procedure – Final report of the Investigation Panel – Decision finding that psychological harassment had occurred – Invitation to attend a pre-disciplinary hearing – Action for annulment – Act not open to challenge – Preparatory act – Admissibility – Collection and use of personal data – Error of assessment – Liability</description>
+<category>Tietosuoja</category>
+</item>
+<item>
+<title>Säädöskokoelma: 1115/2026, Laki kyberturvallisuuslain 17 §:n muuttamisesta</title>
+<link>https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1115</link>
+<guid isPermaLink="true">https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1115</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
 <description></description>
+<category>Kyberturvallisuus</category>
+</item>
+<item>
+<title>Julkaisu: Datasäädös osana EU:n digi- ja datasääntelykokonaisuutta: datan jakamisvelvoite yritysten välillä</title>
+<link>https://erepo.uef.fi/handle/123456789/40548</link>
+<guid isPermaLink="true">https://erepo.uef.fi/handle/123456789/40548</guid>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<description>oikeustiede, lainoppi, datasäädös, datan jakaminen, data, EU-oikeus, digisääntely, datasääntely, oikeustiede, law, data, lainsäädäntö, tietosuoja, EU-oikeus, yritykset, data, legislation, data protection, EU law, enterprises, data, lagstiftning, dataskydd, EU-rätt, företag</description>
+<category>Tietosuoja</category>
+<category>Datasääntely</category>
+</item>
+<item>
+<title>Kyberturvallisuuskeskus: Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus</title>
+<link>https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-41?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</link>
+<guid isPermaLink="true">https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-41?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</guid>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<description>Shibboleth Service Provider tunnistautumispalvelun OpenSAML-kirjastossa on havaittu tunnistautumisen ohittamisen mahdollistava kriittinen haavoittuvuus. Kyberturvallisuuskeskus suosittelee että Shibboleth OpenSAML-kirjastoa käyttävien tunnistautumispalveluiden ylläpitäjät päivittävät välittömästi palvelun uusimpaan versioon.</description>
+<category>Kyberturvallisuus</category>
 </item>
 <item>
 <title>EU-komissio: Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation</title>
@@ -82,7 +107,7 @@
 <category>Tietosuoja</category>
 </item>
 <item>
-<title>Säädöskokoelma: 1066/2026, Laki henkilötietojen käsittelystä Rajavartiolai</title>
+<title>Säädöskokoelma: 1066/2026, Laki henkilötietojen käsittelystä Rajavartiolaitoksessa annetun lain 35 §:n muuttamisesta</title>
 <link>https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1066</link>
 <guid isPermaLink="true">https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1066</guid>
 <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
@@ -125,14 +150,6 @@
 <title>TSV: Tietosuojan maailmankokous: tietosuojaviranomaisilta suosituksia tekoälyagenteista ja tekoälyn käytöstä opetuksessa</title>
 <link>https://tietosuoja.fi/-/tietosuojan-maailmankokous-tietosuojaviranomaisilta-suosituksia-tekoalyagenteista-ja-tekoalyn-kaytosta-opetuksessa</link>
 <guid isPermaLink="true">https://tietosuoja.fi/-/tietosuojan-maailmankokous-tietosuojaviranomaisilta-suosituksia-tekoalyagenteista-ja-tekoalyn-kaytosta-opetuksessa</guid>
-<pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Tietosuoja</category>
-</item>
-<item>
-<title>Edilex: Tietosuojan maailmankokous: tietosuojaviranomaisilta suosituksia tekoälyagenteista ja tekoälyn käytöstä opetuksessa Tietosuojaviranomaiset ovat antaneet tietosuojan maailmankokouksessa Brysselissä 16.</title>
-<link>https://www.edilex.fi/uutiset/104096</link>
-<guid isPermaLink="true">https://www.edilex.fi/uutiset/104096</guid>
 <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
 <description></description>
 <category>Tietosuoja</category>
@@ -184,14 +201,6 @@
 <guid isPermaLink="true">https://www.korkeinoikeus.fi/ennakkopaatokset/ennakkopaatokset-vuosittain/kko202682/</guid>
 <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
 <description>Yksityiselämän suoja – Yksityiselämää loukkaava tiedon levittäminen, Sananvapaus</description>
-<category>Tietosuoja</category>
-</item>
-<item>
-<title>EUT: C-528/25 LK vastaan Firmenauskunft P.U.R. GmbH (tuomio)</title>
-<link>https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62025CJ0528</link>
-<guid isPermaLink="true">https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62025CJ0528</guid>
-<pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
-<description>Ennakkoratkaisupyyntö – Direktiivi 2002/58/EY – 13 artiklan 3 ja 5 kohta – Yksityisyyden ja henkilötietojen suoja – Elinkeinonharjoittajina toimiviin tilaajiin, jotka ovat luonnollisia henkilöitä, kohdistetut ei-toivotut puhelut kaupallisissa tarkoituksissa – Cold calling ‑nimellä kutsuttu käytäntö – Yrityshakemisto – Maksullinen hakemistoon merkitseminen – Vaikutus sopimuksen pätevyyteen – Korvattava vahinko</description>
 <category>Tietosuoja</category>
 </item>
 <item>
@@ -262,20 +271,20 @@
 <description>ikerinar Wed, 18/11/2026 - 13:28</description>
 </item>
 <item>
+<title>IAPP: What privacy leads must ask before allowing generative AI in settlement, mediation contexts</title>
+<link>https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts</link>
+<guid isPermaLink="true">https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts</guid>
+<pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
+<description></description>
+<category>Tietosuoja</category>
+</item>
+<item>
 <title>EU-komissio: Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products</title>
 <link>https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal</link>
 <guid isPermaLink="true">https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal</guid>
 <pubDate>Tue, 17 Nov 2026 09:00:00 +0000</pubDate>
 <description>Anonymous (not verified) Tue, 11/17/2026 - 11:11 The European Commission preliminarily found Temu in breach of the Digital Services Act (DSA) obligation to put in place reasonable, proportionate and effective measures to mitigate the risk of illegal products being offered on its platform. The Commission preliminarily found that Temu&#x27;s mitigation measures include ineffective controls to check the c</description>
 <category>Datasääntely</category>
-</item>
-<item>
-<title>EUT: 165/2026 : 17 November 2026 - Judgment of the Court of Justice in Case C-698/23 P</title>
-<link>https://curia.europa.eu/site/jcms/p1_1000089224</link>
-<guid isPermaLink="true">https://curia.europa.eu/site/jcms/p1_1000089224</guid>
-<pubDate>Tue, 17 Nov 2026 09:00:00 +0000</pubDate>
-<description>EDPS v Parliament and Council Law governing the institutions Processing of personal data by Europol: the Court of Justice confirms that the action brought by the European Data Protection Supervisor (EDPS) against the amendment of the Europol regulation is inadmissible</description>
-<category>Tietosuoja</category>
 </item>
 <item>
 <title>TSV: Tietosuojavaltuutetun toimisto ottaa käyttöön automaatiota tietoturvaloukkausilmoitusten käsittelyssä</title>
@@ -419,15 +428,6 @@
 <guid isPermaLink="true">https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu</guid>
 <pubDate>Wed, 04 Nov 2026 09:00:00 +0000</pubDate>
 <description></description>
-<category>Kyberturvallisuus</category>
-</item>
-<item>
-<title>Asianajajaliitto: Tietosuoja ja kyberturvallisuus asianajajan erikoistumisalueina</title>
-<link>https://asianajajat.fi/2026/11/03/tietosuoja-ja-kyberturvallisuus-asianajajan-erikoistumisalueina/</link>
-<guid isPermaLink="true">https://asianajajat.fi/2026/11/03/tietosuoja-ja-kyberturvallisuus-asianajajan-erikoistumisalueina/</guid>
-<pubDate>Tue, 03 Nov 2026 09:00:00 +0000</pubDate>
-<description>Artikkeli  julkaistiin ensimmäisen kerran Suomen Asianajajat .</description>
-<category>Tietosuoja</category>
 <category>Kyberturvallisuus</category>
 </item>
 <item>

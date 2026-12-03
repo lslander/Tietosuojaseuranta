@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:50:08",
+  "generated": "2026-12-03T05:06:46",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 4,
+      "fetched": 5,
       "error": ""
     },
     {
@@ -103,7 +103,7 @@
       "name": "Finlex, säädöskokoelma",
       "court": "Säädöskokoelma",
       "ok": true,
-      "fetched": 20,
+      "fetched": 23,
       "error": ""
     },
     {
@@ -191,7 +191,7 @@
       "name": "Helda, oikeustieteellinen tiedekunta",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 25,
+      "fetched": 24,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-09-17"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-09-19"
     },
     {
       "id": "utupub",
@@ -215,7 +215,7 @@
       "name": "eRepo (Itä-Suomen yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 23,
+      "fetched": 24,
       "error": ""
     },
     {
@@ -255,7 +255,7 @@
       "name": "IAPP",
       "court": "IAPP",
       "ok": true,
-      "fetched": 19,
+      "fetched": 20,
       "error": ""
     },
     {
@@ -293,28 +293,11 @@
   ],
   "items": [
     {
-      "court": "Kyberturvallisuuskeskus",
-      "source": "Kyberturvallisuuskeskus",
-      "title": "Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus",
-      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-41?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
-      "date": "2026-12-01",
-      "keywords": "",
-      "summary": "Shibboleth Service Provider tunnistautumispalvelun OpenSAML-kirjastossa on havaittu tunnistautumisen ohittamisen mahdollistava kriittinen haavoittuvuus. Kyberturvallisuuskeskus suosittelee että Shibboleth OpenSAML-kirjastoa käyttävien tunnistautumispalveluiden ylläpitäjät päivittävät välittömästi palvelun uusimpaan versioon.",
-      "score": 16,
-      "topics": [
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "kyberturvallisuus",
-        "haavoittuvuus"
-      ]
-    },
-    {
       "court": "EDPS",
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
       "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -330,8 +313,22 @@
       "court": "EDPS",
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS publishes Opinion on EU KIDS Act",
-      "url": "https://www.edps.europa.eu/index.php/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act",
-      "date": "2026-12-01",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act",
+      "date": "2026-12-03",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "International Organisations Workshop 2026: Supervisor's blog post",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
+      "date": "2026-12-03",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -345,7 +342,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "New EDPS Newsletter out now",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -359,7 +356,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -376,7 +373,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "New Opinion: EU-Interpol cooperation requires effective safeguards",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-opinion-eu-interpol-cooperation-requires-effective-safeguards",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -386,17 +383,71 @@
       ]
     },
     {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Blog post on our collaboration with Oxford’s Institute for Ethics in AI",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blog-post-our-collaboration-oxfords-institute-ethics-ai",
-      "date": "2026-12-01",
+      "court": "EUT",
+      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
+      "title": "T-454/24 GB v European Investment Bank (tuomio (unionin yleinen tuomioistuin))",
+      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024TJ0454",
+      "date": "2026-12-02",
+      "keywords": "Civil service – EIB staff – Dignity at Work Policy – Psychological harassment – Investigation procedure – Final report of the Investigation Panel – Decision finding that psychological harassment had occurred – Invitation to attend a pre-disciplinary hearing – Action for annulment – Act not open to challenge – Preparatory act – Admissibility – Collection and use of personal data – Error of assessment – Liability",
+      "summary": "ECLI:EU:T:2026:814",
+      "score": 33,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "personal data"
+      ]
+    },
+    {
+      "court": "Säädöskokoelma",
+      "source": "Finlex, säädöskokoelma",
+      "title": "1115/2026, Laki kyberturvallisuuslain 17 §:n muuttamisesta",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1115",
+      "date": "2026-12-02",
       "keywords": "",
       "summary": "",
-      "score": 23,
-      "topics": [],
+      "score": 33,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
       "tags": [
-        "pvm arvioitu"
+        "kyberturvallisuus"
+      ]
+    },
+    {
+      "court": "Julkaisu",
+      "source": "eRepo (Itä-Suomen yliopisto)",
+      "title": "Datasäädös osana EU:n digi- ja datasääntelykokonaisuutta: datan jakamisvelvoite yritysten välillä",
+      "url": "https://erepo.uef.fi/handle/123456789/40548",
+      "date": "2026-12-01",
+      "keywords": "oikeustiede, lainoppi, datasäädös, datan jakaminen, data, EU-oikeus, digisääntely, datasääntely, oikeustiede, law, data, lainsäädäntö, tietosuoja, EU-oikeus, yritykset, data, legislation, data protection, EU law, enterprises, data, lagstiftning, dataskydd, EU-rätt, företag",
+      "summary": "",
+      "score": 19,
+      "topics": [
+        "Tietosuoja",
+        "Datasääntely"
+      ],
+      "tags": [
+        "tietosuoja",
+        "datasäädös",
+        "data protection"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-41?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-12-01",
+      "keywords": "",
+      "summary": "Shibboleth Service Provider tunnistautumispalvelun OpenSAML-kirjastossa on havaittu tunnistautumisen ohittamisen mahdollistava kriittinen haavoittuvuus. Kyberturvallisuuskeskus suosittelee että Shibboleth OpenSAML-kirjastoa käyttävien tunnistautumispalveluiden ylläpitäjät päivittävät välittömästi palvelun uusimpaan versioon.",
+      "score": 16,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus",
+        "haavoittuvuus"
       ]
     },
     {
@@ -450,7 +501,7 @@
     {
       "court": "Säädöskokoelma",
       "source": "Finlex, säädöskokoelma",
-      "title": "1066/2026, Laki henkilötietojen käsittelystä Rajavartiolai",
+      "title": "1066/2026, Laki henkilötietojen käsittelystä Rajavartiolaitoksessa annetun lain 35 §:n muuttamisesta",
       "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1066",
       "date": "2026-11-27",
       "keywords": "",
@@ -538,22 +589,6 @@
       "keywords": "",
       "summary": "",
       "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Tietosuojan maailmankokous: tietosuojaviranomaisilta suosituksia tekoälyagenteista ja tekoälyn käytöstä opetuksessa Tietosuojaviranomaiset ovat antaneet tietosuojan maailmankokouksessa Brysselissä 16.",
-      "url": "https://www.edilex.fi/uutiset/104096",
-      "date": "2026-11-25",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
       "topics": [
         "Tietosuoja"
       ],
@@ -659,22 +694,6 @@
       ],
       "tags": [
         "yksityiselämän suoja"
-      ]
-    },
-    {
-      "court": "EUT",
-      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
-      "title": "C-528/25 LK vastaan Firmenauskunft P.U.R. GmbH (tuomio)",
-      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62025CJ0528",
-      "date": "2026-11-19",
-      "keywords": "Ennakkoratkaisupyyntö – Direktiivi 2002/58/EY – 13 artiklan 3 ja 5 kohta – Yksityisyyden ja henkilötietojen suoja – Elinkeinonharjoittajina toimiviin tilaajiin, jotka ovat luonnollisia henkilöitä, kohdistetut ei-toivotut puhelut kaupallisissa tarkoituksissa – Cold calling ‑nimellä kutsuttu käytäntö – Yrityshakemisto – Maksullinen hakemistoon merkitseminen – Vaikutus sopimuksen pätevyyteen – Korvattava vahinko",
-      "summary": "ECLI:EU:C:2026:1004",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "henkilötiet"
       ]
     },
     {
@@ -803,6 +822,22 @@
       "tags": []
     },
     {
+      "court": "IAPP",
+      "source": "IAPP",
+      "title": "What privacy leads must ask before allowing generative AI in settlement, mediation contexts",
+      "url": "https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts",
+      "date": "2026-11-18",
+      "keywords": "",
+      "summary": "",
+      "score": 13,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "privacy"
+      ]
+    },
+    {
       "court": "EU-komissio",
       "source": "Komissio, digitaalinen strategia",
       "title": "Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products",
@@ -816,23 +851,6 @@
       ],
       "tags": [
         "DSA"
-      ]
-    },
-    {
-      "court": "EUT",
-      "source": "Unionin tuomioistuimen lehdistötiedotteet",
-      "title": "165/2026 : 17 November 2026 - Judgment of the Court of Justice in Case C-698/23 P",
-      "url": "https://curia.europa.eu/site/jcms/p1_1000089224",
-      "date": "2026-11-17",
-      "keywords": "",
-      "summary": "EDPS v Parliament and Council Law governing the institutions Processing of personal data by Europol: the Court of Justice confirms that the action brought by the European Data Protection Supervisor (EDPS) against the amendment of the Europol regulation is inadmissible",
-      "score": 16,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "personal data",
-        "data protection"
       ]
     },
     {
@@ -1125,24 +1143,6 @@
       ],
       "tags": [
         "cyber"
-      ]
-    },
-    {
-      "court": "Asianajajaliitto",
-      "source": "Suomen Asianajajaliitto",
-      "title": "Tietosuoja ja kyberturvallisuus asianajajan erikoistumisalueina",
-      "url": "https://asianajajat.fi/2026/11/03/tietosuoja-ja-kyberturvallisuus-asianajajan-erikoistumisalueina/",
-      "date": "2026-11-03",
-      "keywords": "",
-      "summary": "Artikkeli  julkaistiin ensimmäisen kerran Suomen Asianajajat .",
-      "score": 16,
-      "topics": [
-        "Tietosuoja",
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "tietosuoja",
-        "kyberturvallisuus"
       ]
     },
     {
@@ -1678,22 +1678,6 @@
     {
       "court": "Säädöskokoelma",
       "source": "Finlex, säädöskokoelma",
-      "title": "831/2026, Laki henkilötietojen käsittelystä Tullissa annetun lain 35 §:n muuttamisesta",
-      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/831",
-      "date": "2026-09-10",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "henkilötiet"
-      ]
-    },
-    {
-      "court": "Säädöskokoelma",
-      "source": "Finlex, säädöskokoelma",
       "title": "830/2026, Laki henkilötietojen käsittelystä poliisitoimessa annetun lain 41 §:n muuttamisesta",
       "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/830",
       "date": "2026-09-10",
@@ -1721,6 +1705,22 @@
       ],
       "tags": [
         "tietojenkalastelu"
+      ]
+    },
+    {
+      "court": "Säädöskokoelma",
+      "source": "Finlex, säädöskokoelma",
+      "title": "791/2026, Laki henkilötietojen käsittelystä Rikosseuraamuslaitoksessa annetun lain muuttamisesta",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/791",
+      "date": "2026-09-08",
+      "keywords": "",
+      "summary": "",
+      "score": 33,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "henkilötiet"
       ]
     },
     {

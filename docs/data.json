@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T05:06:46",
+  "generated": "2026-12-04T05:56:37",
   "window_days": 120,
   "sources": [
     {
@@ -200,7 +200,7 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-09-19"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-09-20"
     },
     {
       "id": "utupub",
@@ -215,7 +215,7 @@
       "name": "eRepo (Itä-Suomen yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 24,
+      "fetched": 23,
       "error": ""
     },
     {
@@ -239,7 +239,7 @@
       "name": "Osuva (Vaasan yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 24,
+      "fetched": 25,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 73,
+      "fetched": 77,
       "error": ""
     },
     {
@@ -297,7 +297,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
       "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -314,7 +314,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS publishes Opinion on EU KIDS Act",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -328,7 +328,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "International Organisations Workshop 2026: Supervisor's blog post",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -342,7 +342,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "New EDPS Newsletter out now",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -356,7 +356,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -373,13 +373,77 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "New Opinion: EU-Interpol cooperation requires effective safeguards",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-opinion-eu-interpol-cooperation-requires-effective-safeguards",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "keywords": "",
       "summary": "",
       "score": 23,
       "topics": [],
       "tags": [
         "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Hallinto-oikeus henkilötietojen käsittelystä journalistista tarkoitusta varten: Kunnanjohtajan on luovutettava pyydetty asiakirja lehden päätoimittajalle henkilötietoja peittelemättä",
+      "url": "https://www.edilex.fi/uutiset/104314",
+      "date": "2026-12-03",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "henkilötiet"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "EIT: Valtio loukkasi oppositiopoliitikon sananvapautta ja yksityiselämän suojaa",
+      "url": "https://www.edilex.fi/uutiset/104309",
+      "date": "2026-12-03",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "yksityiselämän suoja"
+      ]
+    },
+    {
+      "court": "IAPP",
+      "source": "IAPP",
+      "title": "Notes from the IAPP Europe: New digital initiatives, AI litigation and developments in cyber",
+      "url": "https://iapp.org/news/a/notes-from-the-iapp-europe-new-digital-initiatives-ai-litigation-and-developments-in-cyber",
+      "date": "2026-12-03",
+      "keywords": "",
+      "summary": "",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "cyber"
+      ]
+    },
+    {
+      "court": "IAPP",
+      "source": "IAPP",
+      "title": "US House subcommittee weighs AI policy options amid growing cyber incidents",
+      "url": "https://iapp.org/news/a/us-house-subcommittee-weighs-ai-policy-options-amid-growing-cyber-incidents",
+      "date": "2026-12-03",
+      "keywords": "",
+      "summary": "",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "cyber"
       ]
     },
     {

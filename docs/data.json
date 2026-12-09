@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T16:39:32",
+  "generated": "2026-12-09T18:55:31",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 6,
+      "fetched": 8,
       "error": ""
     },
     {
@@ -142,9 +142,9 @@
       "id": "tsv",
       "name": "Tietosuojavaltuutetun toimisto",
       "court": "TSV",
-      "ok": true,
-      "fetched": 20,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "404 Client Error: Not Found for url: https://www.tietosuoja.fi:443/etusivu/-/asset_publisher/GcYqYm2ssJIz/rss"
     },
     {
       "id": "traficom",
@@ -200,7 +200,7 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-09-24"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-09-25"
     },
     {
       "id": "utupub",
@@ -239,7 +239,7 @@
       "name": "Osuva (Vaasan yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 27,
+      "fetched": 20,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 83,
+      "fetched": 80,
       "error": ""
     },
     {
@@ -271,7 +271,7 @@
       "name": "Kyberturvallisuuskeskus",
       "court": "Kyberturvallisuuskeskus",
       "ok": true,
-      "fetched": 428,
+      "fetched": 427,
       "error": ""
     },
     {
@@ -292,6 +292,147 @@
     }
   ],
   "items": [
+    {
+      "court": "EUT",
+      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
+      "title": "T-284/24 Nuctech Warsaw Company Limited sp. z o.o. and InsTech Netherlands BV, anciennement Nuctech Netherlands BV v Eu (tuomio (unionin yleinen tuomioistuin))",
+      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024TJ0284",
+      "date": "2026-12-09",
+      "keywords": "Foreign subsidies distorting the internal market – Threat detection systems sector – Decision ordering an inspection – Article 14(3) of Regulation (EU) 2022/2560 – Obligation to state reasons – Reasonable grounds – Protection of privacy – Action for annulment – Requests for legal hold requests and requests for the transfer of mailboxes stored by another company in a third country – Measures adopted during an inspection – Intermediate measures – Non-actionable measures – Inadmissibility",
+      "summary": "ECLI:EU:T:2026:831",
+      "score": 33,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "privacy"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Kohdennettu mainonta Facebookissa ja Instagramissa: EUYT pitää Metaa koskevan Euroopan tietosuojaneuvoston päätöstä lainmukaisena",
+      "url": "https://www.edilex.fi/uutiset/104492",
+      "date": "2026-12-09",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "tietosuoja"
+      ]
+    },
+    {
+      "court": "EUT",
+      "source": "Unionin tuomioistuimen lehdistötiedotteet",
+      "title": "176/2026 : 9 December 2026 - Judgment of the General Court in Case T-8/24",
+      "url": "https://curia.europa.eu/site/jcms/p1_1000090477",
+      "date": "2026-12-09",
+      "keywords": "",
+      "summary": "Meta Platforms Ireland v European Data Protection Board Law governing the institutions Targeted advertising on Facebook and Instagram: The General Court upholds a decision of the European Data Protection Board (EDPB) concerning Meta as lawful",
+      "score": 13,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "data protection"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
+      "date": "2026-12-09",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Data Protection Day 2027 - Protecting the vulnerable",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
+      "date": "2026-12-09",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Latest episode of Newsletter Digest is out",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out",
+      "date": "2026-12-09",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "International Organisations Workshop 2026: Supervisor's blog post",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
+      "date": "2026-12-09",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "New EDPS Newsletter out now",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now",
+      "date": "2026-12-09",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
+      "date": "2026-12-09",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
     {
       "court": "EU-komissio",
       "source": "Komissio, digitaalinen strategia",
@@ -357,96 +498,6 @@
       ]
     },
     {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
-      "date": "2026-12-08",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "data protection"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "EDPS publishes Opinion on EU KIDS Act",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-eu-kids-act",
-      "date": "2026-12-08",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Latest episode of Newsletter Digest is out",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out",
-      "date": "2026-12-08",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "International Organisations Workshop 2026: Supervisor's blog post",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
-      "date": "2026-12-08",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "New EDPS Newsletter out now",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now",
-      "date": "2026-12-08",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
-      "date": "2026-12-08",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "data protection"
-      ]
-    },
-    {
       "court": "Säädöskokoelma",
       "source": "Finlex, säädöskokoelma",
       "title": "1129/2026, Valtioneuvoston asetus automaattisesta tietojen hausta ja tietojenvaihdosta eurooppalaisessa poliisiyhteistyössä annetun lain ja henkilötietojen käsittelystä poliisitoimessa annetun lain eräiden säännösten kum",
@@ -495,6 +546,22 @@
       ]
     },
     {
+      "court": "IAPP",
+      "source": "IAPP",
+      "title": "The EU AI Act deadline moved, the record-keeping obligation did not",
+      "url": "https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not",
+      "date": "2026-12-05",
+      "keywords": "",
+      "summary": "",
+      "score": 13,
+      "topics": [
+        "Datasääntely"
+      ],
+      "tags": [
+        "AI Act"
+      ]
+    },
+    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 49/2026",
@@ -526,22 +593,6 @@
       ],
       "tags": [
         "DSA"
-      ]
-    },
-    {
-      "court": "Julkaisu",
-      "source": "Osuva (Vaasan yliopisto)",
-      "title": "Alaikäisten hyvinvointi EU:n digipalvelusäädöksessä : Verkkoalustojen velvollisuudet alaikäisten hyvinvoinnin suojaamiseksi",
-      "url": "https://osuva.uwasa.fi/handle/11111/21711",
-      "date": "2026-12-04",
-      "keywords": "lainsäädäntö, alaikäiset, hyvinvointi, oikeudellinen sääntely, riskit, nuoret, kansainväliset sopimukset, oikeudet, perusoikeudet, lapset (ikäryhmät), fi=Julkisoikeus|en=Public Law|, fi=Hallintotieteiden kandidaattiohjelma|en=Bachelor Programme in Administrative Sciences|",
-      "summary": "Alaikäiset käyttävät nykyään erilaisia verkkoalustoja, jotka tarjoavat mahdollisuuksia muun muassa yhteydenpitoon, tiedonsaantiin ja osallistumiseen. Verkkoalustojen käyttöön liittyy kuitenkin myös riskejä, jotka voivat vaikuttaa kielteisesti alaikäisten hyvinvointiin ja kehitykseen. Euroopan unionin digipalvelusäädös (EU) 2022/2065 sisältää useita verkkoalustoille asetettuja velvollisuuksia, joid",
-      "score": 13,
-      "topics": [
-        "Datasääntely"
-      ],
-      "tags": [
-        "digipalvelusäädös"
       ]
     },
     {
@@ -606,22 +657,6 @@
       ],
       "tags": [
         "cyber"
-      ]
-    },
-    {
-      "court": "EUT",
-      "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
-      "title": "T-454/24 GB v European Investment Bank (tuomio (unionin yleinen tuomioistuin))",
-      "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024TJ0454",
-      "date": "2026-12-02",
-      "keywords": "Civil service – EIB staff – Dignity at Work Policy – Psychological harassment – Investigation procedure – Final report of the Investigation Panel – Decision finding that psychological harassment had occurred – Invitation to attend a pre-disciplinary hearing – Action for annulment – Act not open to challenge – Preparatory act – Admissibility – Collection and use of personal data – Error of assessment – Liability",
-      "summary": "ECLI:EU:T:2026:814",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "personal data"
       ]
     },
     {
@@ -690,22 +725,6 @@
       ],
       "tags": [
         "DSA"
-      ]
-    },
-    {
-      "court": "IAPP",
-      "source": "IAPP",
-      "title": "The ADM moment: Why privacy law, not AI law, will govern AI agents",
-      "url": "https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents",
-      "date": "2026-11-30",
-      "keywords": "",
-      "summary": "",
-      "score": 13,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "privacy"
       ]
     },
     {
@@ -807,22 +826,6 @@
       ]
     },
     {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Tietosuojan maailmankokous: tietosuojaviranomaisilta suosituksia tekoälyagenteista ja tekoälyn käytöstä opetuksessa",
-      "url": "https://tietosuoja.fi/-/tietosuojan-maailmankokous-tietosuojaviranomaisilta-suosituksia-tekoalyagenteista-ja-tekoalyn-kaytosta-opetuksessa",
-      "date": "2026-11-25",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja"
-      ]
-    },
-    {
       "court": "Julkaisu",
       "source": "Osuva (Vaasan yliopisto)",
       "title": "Kyberturvallisuus ihmisten, teknologian ja organisaation yhteispelinä ; Dokumenttianalyysi kansallisen ohjauksen sosioteknisistä ulottuvuuksista hyvinvointialueiden tietoturva- ja tietosuojalinjauksissa",
@@ -838,23 +841,6 @@
       "tags": [
         "tietosuoja",
         "kyberturvallisuus"
-      ]
-    },
-    {
-      "court": "Julkaisu",
-      "source": "Osuva (Vaasan yliopisto)",
-      "title": "Teknologian vaikutus yksityisyyden suojaan",
-      "url": "https://osuva.uwasa.fi/handle/11111/21583",
-      "date": "2026-11-25",
-      "keywords": "yksilönsuoja, henkilötiedot, yksityisyys, perusoikeudet, ihmisoikeudet, tietosuojalaki, teknologia, valvonta, tietosuoja, fi=Julkisoikeus|en=Public Law|, fi=Hallintotieteiden maisteriohjelma|en=Master's Programme in Administrative Sciences|",
-      "summary": "Tutkimuksen aiheena on teknologian vaikutus yksityisyyden suojaan. Aihe on tänä päivänä hyvinkin ajankohtainen, koska elämme tällä hetkellä hyvin vahvasti teknologian aikakaudella ja teknologia kehittyy jatkuvasti. Aiheen ajankohtaisuutta vahvistaa myös globalisaatio; niin yritykset, viranomaiset kuin tavalliset ihmiset voivat käyttää ja julkaista henkilötietoja maailmanlaajuisesti. Tutkimuksen ai",
-      "score": 16,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja",
-        "henkilötiet"
       ]
     },
     {
@@ -1064,58 +1050,6 @@
       ]
     },
     {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Tietosuojavaltuutetun toimisto ottaa käyttöön automaatiota tietoturvaloukkausilmoitusten käsittelyssä",
-      "url": "https://tietosuoja.fi/-/tietosuojavaltuutetun-toimisto-ottaa-kayttoon-automaatiota-tietoturvaloukkausilmoitusten-kasittelyssa",
-      "date": "2026-11-16",
-      "keywords": "",
-      "summary": "",
-      "score": 63,
-      "topics": [
-        "Tietosuoja",
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "tärkeä",
-        "tietosuoja",
-        "tietosuojavaltuutet",
-        "tietoturvaloukkaus"
-      ]
-    },
-    {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Euroopan tietosuojaneuvostolta arviointi tiedonsiirroista Etelä-Koreaan sekä lopulliset versiot BCR-suosituksista ja oikeutettua etua koskevasta ohjeesta",
-      "url": "https://tietosuoja.fi/-/euroopan-tietosuojaneuvostolta-arviointi-tiedonsiirroista-etela-koreaan-seka-lopulliset-versiot-bcr-suosituksista-ja-oikeutettua-etua-koskevasta-ohjeesta",
-      "date": "2026-11-13",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja"
-      ]
-    },
-    {
-      "court": "IAPP",
-      "source": "IAPP",
-      "title": "Closing the AI connector blind spot: A certification model for privacy teams",
-      "url": "https://iapp.org/news/a/closing-the-ai-connector-blind-spot-a-certification-model-for-privacy-teams",
-      "date": "2026-11-13",
-      "keywords": "",
-      "summary": "",
-      "score": 13,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "privacy"
-      ]
-    },
-    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 46/2026",
@@ -1129,22 +1063,6 @@
       ],
       "tags": [
         "kyberturvallisuus"
-      ]
-    },
-    {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "EU-maiden tietosuojaviranomaiset selvittävät vuonna 2027 automaattista päätöksentekoa rekrytoinnissa",
-      "url": "https://tietosuoja.fi/-/eu-maiden-tietosuojaviranomaiset-selvittavat-vuonna-2027-automaattista-paatoksentekoa-rekrytoinnissa",
-      "date": "2026-11-12",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja"
       ]
     },
     {
@@ -1308,22 +1226,6 @@
       ]
     },
     {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Uusi sivusto kokoaa materiaaleja lasten ja nuorten tietosuojasta",
-      "url": "https://tietosuoja.fi/-/uusi-sivusto-kokoaa-materiaaleja-lasten-ja-nuorten-tietosuojasta",
-      "date": "2026-11-04",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja"
-      ]
-    },
-    {
       "court": "ENISA",
       "source": "ENISA, uutiset",
       "title": "Joint statement on cyber incidents in refrigeration systems across the EU",
@@ -1356,24 +1258,6 @@
       ]
     },
     {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Apulaistietosuojavaltuutettu: Turvallisuusviranomaisten mahdollisia pilvisiirtymiä on valmisteltava erityisen huolellisesti",
-      "url": "https://tietosuoja.fi/-/apulaistietosuojavaltuutettu-turvallisuusviranomaisten-mahdollisia-pilvisiirtymia-on-valmisteltava-erityisen-huolellisesti",
-      "date": "2026-11-02",
-      "keywords": "",
-      "summary": "",
-      "score": 48,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tärkeä",
-        "tietosuoja",
-        "tietosuojavaltuutet"
-      ]
-    },
-    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 44/2026",
@@ -1387,37 +1271,6 @@
       ],
       "tags": [
         "kyberturvallisuus"
-      ]
-    },
-    {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Ajankohtaista tietoturvaloukkauksista: Maksukorttitietoja viedään verkkokauppahyökkäyksissä ja murrettuja Microsoft 365-tilejä hyödynnetään tilisiirtohuijauksissa",
-      "url": "https://tietosuoja.fi/-/ajankohtaista-tietoturvaloukkauksista-maksukorttitietoja-viedaan-verkkokauppahyokkayksissa-ja-murrettuja-microsoft-365-tileja-hyodynnetaan-tilisiirtohuijauksissa",
-      "date": "2026-10-29",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [],
-      "tags": []
-    },
-    {
-      "court": "Julkaisu",
-      "source": "Osuva (Vaasan yliopisto)",
-      "title": "Antidopingtoiminnan henkilötietojen julkisuus tietosuojan koetinkivenä – kommentti apulaistietosuojavaltuutetun päätökseen",
-      "url": "https://osuva.uwasa.fi/handle/11111/21450",
-      "date": "2026-10-28",
-      "keywords": "Doping, Henkilötieto, Tietosuoja, Tietosuojavaltuutettu, Urheilu, fi=Julkisoikeus|en=Public Law|",
-      "summary": "Kirjoituksessa tarkastellaan apulaistietosuojavaltuutetun 4.8.2026 antamaa päätöstä, jossa arvioitiin Suomen urheilun eettinen keskus SUEK ry:n menettelyä urheilijan dopingrikkomukseen liittyvien henkilötietojen julkaisemisessa. Apulaistietosuojavaltuutettu hylkäsi yleisen edun ja suostumuksen henkilötietojen käsittelyperusteena, mutta hyväksyi sopimusperusteen. Julkaiseminen todettiin kuitenkin s",
-      "score": 31,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tärkeä",
-        "tietosuoja",
-        "henkilötiet",
-        "tietosuojavaltuutet"
       ]
     },
     {
@@ -1519,24 +1372,6 @@
       ]
     },
     {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Plastic Surgery Center Helsingille seuraamusmaksu tietosuojavaltuutetun toimiston määräyksen noudattamatta jättämisestä",
-      "url": "https://tietosuoja.fi/-/plastic-surgery-center-helsingille-seuraamusmaksu-tietosuojavaltuutetun-toimiston-maarayksen-noudattamatta-jattamisesta",
-      "date": "2026-10-13",
-      "keywords": "",
-      "summary": "",
-      "score": 60,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tärkeä",
-        "tietosuoja",
-        "tietosuojavaltuutet"
-      ]
-    },
-    {
       "court": "Säädöskokoelma",
       "source": "Finlex, säädöskokoelma",
       "title": "875/2026, Laki  henkilötietojen käsittelystä poliisitoimessa annetun lain eräiden säännösten kumoamisesta",
@@ -1550,22 +1385,6 @@
       ],
       "tags": [
         "henkilötiet"
-      ]
-    },
-    {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Euroopan tietosuojaneuvosto julkaisi lausunnon älylasien tietosuojahaasteista",
-      "url": "https://tietosuoja.fi/-/euroopan-tietosuojaneuvosto-julkaisi-lausunnon-alylasien-tietosuojahaasteista",
-      "date": "2026-10-13",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja"
       ]
     },
     {
@@ -1652,23 +1471,6 @@
       ]
     },
     {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Mindemo Oy:lle seuraamusmaksu verkkosivuevästeiden tietosuojapuutteista",
-      "url": "https://tietosuoja.fi/-/mindemo-oy-lle-seuraamusmaksu-verkkosivuevasteiden-tietosuojapuutteista",
-      "date": "2026-10-08",
-      "keywords": "",
-      "summary": "",
-      "score": 45,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tärkeä",
-        "tietosuoja"
-      ]
-    },
-    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Atlassian-tuotteissa kriittinen hyväksikäytetty tiedostojenlukuhaavoittuvuus",
@@ -1747,41 +1549,6 @@
       "tags": [
         "kyberturvallisuus",
         "haavoittuvuus"
-      ]
-    },
-    {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Euroopan tietosuojaneuvosto yhdenmukaistaa seuraamusmaksujen määräämisen arviointia EU:ssa",
-      "url": "https://tietosuoja.fi/-/euroopan-tietosuojaneuvosto-yhdenmukaistaa-seuraamusmaksujen-maaraamisen-arviointia-eu-ssa",
-      "date": "2026-09-23",
-      "keywords": "",
-      "summary": "",
-      "score": 45,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tärkeä",
-        "tietosuoja"
-      ]
-    },
-    {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Tietosuojavaltuutettu antoi uuden päätöksen koulujen sähköistä opetusalustaa koskevassa asiassa",
-      "url": "https://tietosuoja.fi/-/tietosuojavaltuutettu-antoi-uuden-paatoksen-koulujen-sahkoista-opetusalustaa-koskevassa-asiassa",
-      "date": "2026-09-22",
-      "keywords": "",
-      "summary": "",
-      "score": 48,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tärkeä",
-        "tietosuoja",
-        "tietosuojavaltuutet"
       ]
     },
     {
@@ -1966,24 +1733,6 @@
       ]
     },
     {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Tietosuojavaltuutettu selvittää Kotkamiehen sosiaalisen median videoiden laillisuutta",
-      "url": "https://tietosuoja.fi/-/tietosuojavaltuutettu-selvittaa-kotkamiehen-sosiaalisen-median-videoiden-laillisuutta",
-      "date": "2026-09-04",
-      "keywords": "",
-      "summary": "",
-      "score": 48,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tärkeä",
-        "tietosuoja",
-        "tietosuojavaltuutet"
-      ]
-    },
-    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Kyberturvallisuuskeskuksen viikkokatsaus - 36/2026",
@@ -2018,24 +1767,6 @@
       ]
     },
     {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Tietosuojavaltuutettu muistuttaa: älylasien käytössä on huomioitava tietosuojasäännöt",
-      "url": "https://tietosuoja.fi/-/tietosuojavaltuutettu-muistuttaa-alylasien-kaytossa-on-huomioitava-tietosuojasaannot",
-      "date": "2026-08-26",
-      "keywords": "",
-      "summary": "",
-      "score": 48,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tärkeä",
-        "tietosuoja",
-        "tietosuojavaltuutet"
-      ]
-    },
-    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Valmistaja - varaudu ennalta kyberkestävyyssäädöksen mukaiseen haavoittuvuuksien ja poikkeamien ilmoittamiseen",
@@ -2065,40 +1796,6 @@
       ],
       "tags": [
         "kyberturvallisuus"
-      ]
-    },
-    {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Apulaistietosuojavaltuutettu: Tietoa urheilijan lievästä dopingrikkomuksesta ei olisi pitänyt julkaista, kun toimintakielto oli jo päättynyt",
-      "url": "https://tietosuoja.fi/-/apulaistietosuojavaltuutettu-tietoa-urheilijan-lievasta-dopingrikkomuksesta-ei-olisi-pitanyt-julkaista-kun-toimintakielto-oli-jo-paattynyt",
-      "date": "2026-08-17",
-      "keywords": "",
-      "summary": "",
-      "score": 48,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tärkeä",
-        "tietosuoja",
-        "tietosuojavaltuutet"
-      ]
-    },
-    {
-      "court": "TSV",
-      "source": "Tietosuojavaltuutetun toimisto",
-      "title": "Norjan tietosuojaviranomaiselta huomautus ELIXIA-liikuntakeskuksille – asiakkaille ei kerrottu riittävän selkeästi oikeudesta vastustaa valokuvien keräämistä",
-      "url": "https://tietosuoja.fi/-/norjan-tietosuojaviranomaiselta-huomautus-elixia-liikuntakeskuksille-asiakkaille-ei-kerrottu-riittavan-selkeasti-oikeudesta-vastustaa-valokuvien-keraamista",
-      "date": "2026-08-17",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja"
       ]
     },
     {

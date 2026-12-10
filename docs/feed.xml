@@ -4,13 +4,106 @@
 <link>https://lslander.github.io/Tietosuojaseuranta/</link>
 <description>Tietosuoja, teknologia ja datasääntely</description>
 <language>fi</language>
-<lastBuildDate>Wed, 09 Dec 2026 18:55:31 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 20:50:17 +0000</lastBuildDate>
 <item>
-<title>EUT: T-284/24 Nuctech Warsaw Company Limited sp. z o.o. and InsTech Netherlands BV, anciennement Nuctech Netherlands BV v Eu (tuomio (unionin yleinen tuomioistuin))</title>
-<link>https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024TJ0284</link>
-<guid isPermaLink="true">https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62024TJ0284</guid>
-<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-<description>Foreign subsidies distorting the internal market – Threat detection systems sector – Decision ordering an inspection – Article 14(3) of Regulation (EU) 2022/2560 – Obligation to state reasons – Reasonable grounds – Protection of privacy – Action for annulment – Requests for legal hold requests and requests for the transfer of mailboxes stored by another company in a third country – Measures adopted during an inspection – Intermediate measures – Non-actionable measures – Inadmissibility</description>
+<title>EUT: C-227/25 DR ja DS vastaan Euroopan vakuutus- ja lisäeläkeviranomainen (tuomio)</title>
+<link>https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62025CJ0227</link>
+<guid isPermaLink="true">https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62025CJ0227</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description>Muutoksenhaku – Henkilöstö – Vahingonkorvauskanne – SEUT 268 artikla ja SEUT 340 artiklan toinen kohta – Sopimussuhteen ulkopuolinen Euroopan unionin vastuu – Unionin toimielin tai laitos on laiminlyönyt henkilötietojen suojaa koskevan velvollisuutensa – Asetus (EU) 2018/1725 – Oikeusriita, joka perustuu virkamiehen tai toimihenkilön ja unionin toimielimen väliseen palvelussuhteeseen – Oikeussuojakeinot – SEUT 270 artikla – Euroopan unionin virkamiehiin sovellettavat henkilöstösäännöt – 40, 42 b, 55 a, 90 ja 91 artikla – Käsite ”henkilöstösäännöissä tarkoitettu henkilö” – Kyseisen virkamiehen </description>
+<category>Tietosuoja</category>
+</item>
+<item>
+<title>Kyberturvallisuuskeskus: Microsoft .NET Frameworkin kriittistä NemesIIS-haavoittuvuutta käytetään hyökkäyksissä, tietomurtoja myös Suomessa</title>
+<link>https://www.kyberturvallisuuskeskus.fi/fi/varoitukset/varoitus-2026-2?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</link>
+<guid isPermaLink="true">https://www.kyberturvallisuuskeskus.fi/fi/varoitukset/varoitus-2026-2?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description>Kyberturvallisuuskeskus on saanut useita ilmoituksia Microsoft .NET Frameworkin kriittisen haavoittuvuuden aktiivisesta hyväksikäytöstä Suomessa. Haavoittuvuuden avulla tunnistautumaton hyökkääjä voi suorittaa haluamaansa koodia IIS-palvelimella. Hyväksikäyttöä on havaittu laajasti eri puolilla maailmaa ja Suomessa. Kehotamme organisaatioita asentamaan Microsoftin joulukuun .NET Framework -tietotu</description>
+<category>Kyberturvallisuus</category>
+</item>
+<item>
+<title>Traficom: Tekoäly nopeuttaa kyberhyökkäyksiä ja lyhentää reagointiaikaa</title>
+<link>https://www.traficom.fi/fi/uutiset/tekoaly-nopeuttaa-kyberhyokkayksia-ja-lyhentaa-reagointiaikaa</link>
+<guid isPermaLink="true">https://www.traficom.fi/fi/uutiset/tekoaly-nopeuttaa-kyberhyokkayksia-ja-lyhentaa-reagointiaikaa</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+<category>Kyberturvallisuus</category>
+</item>
+<item>
+<title>Edilex: Tekoäly nopeuttaa kyberhyökkäyksiä ja lyhentää reagointiaikaa – Traficomin selvitys kokoaa oppeja tekoälyä hyödyntäneistä kyberhyökkäyksistä ja antaa organisaatioille käytännön suosituksia varautumise</title>
+<link>https://www.edilex.fi/uutiset/104525</link>
+<guid isPermaLink="true">https://www.edilex.fi/uutiset/104525</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+<category>Kyberturvallisuus</category>
+</item>
+<item>
+<title>EP: Press release - Digital euro deal: innovation to secure sovereignty, privacy and stability</title>
+<link>https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/</link>
+<guid isPermaLink="true">https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description>Parliament and Council have agreed on the legal framework of the digital euro, giving citizens and businesses a safe and innovative way to pay and reducing reliance on non-EU providers. Committee on Economic and Monetary Affairs Source : © European Union, 2026 - EP</description>
+<category>Tietosuoja</category>
+</item>
+<item>
+<title>IAPP: Beyond enforcement: What it will take to make India&#x27;s data protection laws work</title>
+<link>https://iapp.org/news/a/beyond-enforcement-what-it-will-take-to-make-india-s-data-protection-laws-work</link>
+<guid isPermaLink="true">https://iapp.org/news/a/beyond-enforcement-what-it-will-take-to-make-india-s-data-protection-laws-work</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+<category>Tietosuoja</category>
+</item>
+<item>
+<title>ENISA: Firewall - Cybersecurity Market Analysis</title>
+<link>https://www.enisa.europa.eu/publications/firewall-cybersecurity-market-analysis</link>
+<guid isPermaLink="true">https://www.enisa.europa.eu/publications/firewall-cybersecurity-market-analysis</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+<category>Kyberturvallisuus</category>
+</item>
+<item>
+<title>EDPS: News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more</title>
+<link>https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+<category>Tietosuoja</category>
+</item>
+<item>
+<title>EDPS: Data Protection Day 2027 - Protecting the vulnerable</title>
+<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+<category>Tietosuoja</category>
+</item>
+<item>
+<title>EDPS: Latest episode of Newsletter Digest is out</title>
+<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+</item>
+<item>
+<title>EDPS: International Organisations Workshop 2026: Supervisor&#x27;s blog post</title>
+<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+</item>
+<item>
+<title>EDPS: New EDPS Newsletter out now</title>
+<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
+</item>
+<item>
+<title>EDPS: Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam</title>
+<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam</link>
+<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+<description></description>
 <category>Tietosuoja</category>
 </item>
 <item>
@@ -30,73 +123,12 @@
 <category>Tietosuoja</category>
 </item>
 <item>
-<title>EDPS: News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more</title>
-<link>https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users</link>
-<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users</guid>
-<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Tietosuoja</category>
-</item>
-<item>
-<title>EDPS: Data Protection Day 2027 - Protecting the vulnerable</title>
-<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0</link>
-<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0</guid>
-<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Tietosuoja</category>
-</item>
-<item>
-<title>EDPS: Latest episode of Newsletter Digest is out</title>
-<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out</link>
-<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out</guid>
-<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-<description></description>
-</item>
-<item>
-<title>EDPS: International Organisations Workshop 2026: Supervisor&#x27;s blog post</title>
-<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post</link>
-<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post</guid>
-<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-<description></description>
-</item>
-<item>
-<title>EDPS: New EDPS Newsletter out now</title>
-<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now</link>
-<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now</guid>
-<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-<description></description>
-</item>
-<item>
-<title>EDPS: Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam</title>
-<link>https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam</link>
-<guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam</guid>
-<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Tietosuoja</category>
-</item>
-<item>
 <title>EU-komissio: Commission designates Amazon&#x27;s and Microsoft&#x27;s cloud services under the Digital Markets Act</title>
 <link>https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act</link>
 <guid isPermaLink="true">https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act</guid>
 <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
 <description>baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure). The companies now have six months to ensure full compliance of their cloud services with the applicable DMA obligations. The inv</description>
 <category>Datasääntely</category>
-</item>
-<item>
-<title>Traficom: Traficomin Kyberturvallisuuskeskus suosittelee nopeuttamaan siirtymää kvanttiturvalliseen salaukseen</title>
-<link>https://www.traficom.fi/fi/uutiset/traficomin-kyberturvallisuuskeskus-suosittelee-nopeuttamaan-siirtymaa-kvanttiturvalliseen-salaukseen-0</link>
-<guid isPermaLink="true">https://www.traficom.fi/fi/uutiset/traficomin-kyberturvallisuuskeskus-suosittelee-nopeuttamaan-siirtymaa-kvanttiturvalliseen-salaukseen-0</guid>
-<pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Kyberturvallisuus</category>
-</item>
-<item>
-<title>Edilex: Traficomin Kyberturvallisuuskeskus suosittelee nopeuttamaan siirtymää kvanttiturvalliseen salaukseen</title>
-<link>https://www.edilex.fi/uutiset/104427</link>
-<guid isPermaLink="true">https://www.edilex.fi/uutiset/104427</guid>
-<pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Kyberturvallisuus</category>
 </item>
 <item>
 <title>Kyberturvallisuuskeskus: Traficomin Kyberturvallisuuskeskus suosittelee nopeuttamaan siirtymää kvanttiturvalliseen salaukseen</title>
@@ -155,19 +187,19 @@
 <category>Datasääntely</category>
 </item>
 <item>
+<title>Julkaisu: Alaikäisten hyvinvointi EU:n digipalvelusäädöksessä : Verkkoalustojen velvollisuudet alaikäisten hyvinvoinnin suojaamiseksi</title>
+<link>https://osuva.uwasa.fi/handle/11111/21711</link>
+<guid isPermaLink="true">https://osuva.uwasa.fi/handle/11111/21711</guid>
+<pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+<description>lainsäädäntö, alaikäiset, hyvinvointi, oikeudellinen sääntely, riskit, nuoret, kansainväliset sopimukset, oikeudet, perusoikeudet, lapset (ikäryhmät), fi=Julkisoikeus|en=Public Law|, fi=Hallintotieteiden kandidaattiohjelma|en=Bachelor Programme in Administrative Sciences|</description>
+<category>Datasääntely</category>
+</item>
+<item>
 <title>Asianajajaliitto: Lausunto sähköisen viestinnän tietosuojadirektiivin kansallisia laajennuksia koskevasta arviomuistioluonnoksesta</title>
 <link>https://asianajajat.fi/2026/12/04/lausunto-sahkoisen-viestinnan-tietosuojadirektiivin-kansallisia-laajennuksia-koskevasta-arviomuistioluonnoksesta/</link>
 <guid isPermaLink="true">https://asianajajat.fi/2026/12/04/lausunto-sahkoisen-viestinnan-tietosuojadirektiivin-kansallisia-laajennuksia-koskevasta-arviomuistioluonnoksesta/</guid>
 <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
 <description>Artikkeli  julkaistiin ensimmäisen kerran Suomen Asianajajat .</description>
-<category>Tietosuoja</category>
-</item>
-<item>
-<title>Edilex: Hallinto-oikeus henkilötietojen käsittelystä journalistista tarkoitusta varten: Kunnanjohtajan on luovutettava pyydetty asiakirja lehden päätoimittajalle henkilötietoja peittelemättä Valittajan mukaan</title>
-<link>https://www.edilex.fi/uutiset/104314</link>
-<guid isPermaLink="true">https://www.edilex.fi/uutiset/104314</guid>
-<pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-<description></description>
 <category>Tietosuoja</category>
 </item>
 <item>
@@ -277,11 +309,11 @@
 <category>Kyberturvallisuus</category>
 </item>
 <item>
-<title>IAPP: The Garante&#x27;s recent 805M euro sanction on the ePrivacy Directive</title>
-<link>https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive</link>
-<guid isPermaLink="true">https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive</guid>
+<title>Julkaisu: Teknologian vaikutus yksityisyyden suojaan</title>
+<link>https://osuva.uwasa.fi/handle/11111/21583</link>
+<guid isPermaLink="true">https://osuva.uwasa.fi/handle/11111/21583</guid>
 <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
-<description></description>
+<description>yksilönsuoja, henkilötiedot, yksityisyys, perusoikeudet, ihmisoikeudet, tietosuojalaki, teknologia, valvonta, tietosuoja, fi=Julkisoikeus|en=Public Law|, fi=Hallintotieteiden maisteriohjelma|en=Master&#x27;s Programme in Administrative Sciences|</description>
 <category>Tietosuoja</category>
 </item>
 <item>
@@ -363,14 +395,6 @@
 <title>IAPP: Clinical trials, CROs and the end of &#x27;privacy as paperwork&#x27;</title>
 <link>https://iapp.org/news/a/clinical-trials-cros-and-the-end-of-privacy-as-paperwork</link>
 <guid isPermaLink="true">https://iapp.org/news/a/clinical-trials-cros-and-the-end-of-privacy-as-paperwork</guid>
-<pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Tietosuoja</category>
-</item>
-<item>
-<title>IAPP: What privacy leads must ask before allowing generative AI in settlement, mediation contexts</title>
-<link>https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts</link>
-<guid isPermaLink="true">https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts</guid>
 <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
 <description></description>
 <category>Tietosuoja</category>
@@ -495,6 +519,14 @@
 <category>Kyberturvallisuus</category>
 </item>
 <item>
+<title>Julkaisu: Antidopingtoiminnan henkilötietojen julkisuus tietosuojan koetinkivenä – kommentti apulaistietosuojavaltuutetun päätökseen</title>
+<link>https://osuva.uwasa.fi/handle/11111/21450</link>
+<guid isPermaLink="true">https://osuva.uwasa.fi/handle/11111/21450</guid>
+<pubDate>Wed, 28 Oct 2026 09:00:00 +0000</pubDate>
+<description>Doping, Henkilötieto, Tietosuoja, Tietosuojavaltuutettu, Urheilu, fi=Julkisoikeus|en=Public Law|</description>
+<category>Tietosuoja</category>
+</item>
+<item>
 <title>Julkaisu: Doping ei poista tietosuojaa – urheilijan henkilötietojen julkaiseminen ratkaisussa C-474/24</title>
 <link>https://osuva.uwasa.fi/handle/11111/21435</link>
 <guid isPermaLink="true">https://osuva.uwasa.fi/handle/11111/21435</guid>
@@ -604,38 +636,6 @@
 <guid isPermaLink="true">https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-402026?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</guid>
 <pubDate>Fri, 02 Oct 2026 09:00:00 +0000</pubDate>
 <description>Kyberturvallisuuskeskus julkaisi vakavan varoituksen tietomurroista, johon hyödynnetään haavoittuvia verkon reunalaitteita. Ohjelmistohaavoittuvuudet ja niiden hyväksikäytöt ovat olleet keskeisiä turvallisuusteemoja jo pitkään. Muistutamme myös nopean päivittämisen sekä murtojälkien selvittämisen tärkeydestä. Lisäksi kerromme kuulumisia eri kyberharjoituksista.</description>
-<category>Kyberturvallisuus</category>
-</item>
-<item>
-<title>Kyberturvallisuuskeskus: Citrix NetScaler -haavoittuvuuksia hyväksikäytetty Suomessa</title>
-<link>https://www.kyberturvallisuuskeskus.fi/fi/uutiset/citrix-netscaler-haavoittuvuuksia-hyvaksikaytetty-suomessa?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</link>
-<guid isPermaLink="true">https://www.kyberturvallisuuskeskus.fi/fi/uutiset/citrix-netscaler-haavoittuvuuksia-hyvaksikaytetty-suomessa?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</guid>
-<pubDate>Thu, 01 Oct 2026 09:00:00 +0000</pubDate>
-<description>Kyberturvallisuuskeskus on julkaissut varoituksen Citrix NetScaler ADC- ja Gateway-tuotteiden useista kriittisistä haavoittuvuuksista, joiden aktiivista hyväksikäyttöä on havaittu myös Suomessa. Haavoittuvuudet voivat mahdollistaa esimerkiksi etäkoodin suorittamisen ilman tunnistautumista, palvelunestohyökkäykset sekä muun haitallisen toiminnan järjestelmissä. Organisaatioita suositellaan päivittä</description>
-<category>Kyberturvallisuus</category>
-</item>
-<item>
-<title>ENISA: Cybersecurity Month @ work: Employees&#x27; skills under the looking glass</title>
-<link>https://www.enisa.europa.eu/news/cybersecurity-month-work-employees-skills-under-the-looking-glass</link>
-<guid isPermaLink="true">https://www.enisa.europa.eu/news/cybersecurity-month-work-employees-skills-under-the-looking-glass</guid>
-<pubDate>Wed, 30 Sep 2026 09:00:00 +0000</pubDate>
-<description></description>
-<category>Kyberturvallisuus</category>
-</item>
-<item>
-<title>Kyberturvallisuuskeskus: Kyberturvallisuuskeskuksen viikkokatsaus – 39/2026</title>
-<link>https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-392026?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</link>
-<guid isPermaLink="true">https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-392026?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</guid>
-<pubDate>Fri, 25 Sep 2026 09:00:00 +0000</pubDate>
-<description>Tällä viikolla kerromme pankkien torjumista huijausyrityksistä ja muistutamme miten suojautua yhä kehittyvämmiltä petoksilta. Lisäksi käsittelemme organisaatioiden kyberturvallisuuden perusasioita, kuten päivitysten merkitystä ja lokitietojen keräämistä, sekä esittelemme uuden uhkamallinnuksen materiaalipaketin. Lopuksi tutustumme ajankohtaisiin huijauksiin ja haavoittuvuustiedotteisiin.</description>
-<category>Kyberturvallisuus</category>
-</item>
-<item>
-<title>ENISA: Exploring the evolution of the cyber threat landscape: How dependencies weaken our digital resilience</title>
-<link>https://www.enisa.europa.eu/news/exploring-the-evolution-of-the-cyber-threat-landscape-how-dependencies-weaken-our-digital-resilience</link>
-<guid isPermaLink="true">https://www.enisa.europa.eu/news/exploring-the-evolution-of-the-cyber-threat-landscape-how-dependencies-weaken-our-digital-resilience</guid>
-<pubDate>Tue, 22 Sep 2026 09:00:00 +0000</pubDate>
-<description></description>
 <category>Kyberturvallisuus</category>
 </item>
 </channel></rss>

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T21:56:35",
+  "generated": "2026-12-14T22:30:33",
   "window_days": 120,
   "sources": [
     {
@@ -183,7 +183,7 @@
       "name": "Helda (Helsingin yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 9,
+      "fetched": 10,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-09-27"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-09-30"
     },
     {
       "id": "utupub",
@@ -239,7 +239,7 @@
       "name": "Osuva (Vaasan yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 27,
+      "fetched": 26,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 82,
+      "fetched": 76,
       "error": ""
     },
     {
@@ -293,6 +293,167 @@
   ],
   "items": [
     {
+      "court": "Julkaisu",
+      "source": "Helda (Helsingin yliopisto)",
+      "title": "From a design choice to a prohibited AI practice?  : Dark patterns and the threshold of Article 5(1)(a) of the AI Act",
+      "url": "http://hdl.handle.net/10138/642614",
+      "date": "2026-12-14",
+      "keywords": "tekoälyoikeus, Artificial Intelligence, dark patterns, significant harm, Article 5(1)(a) AI Act, prohibited AI practices, AI Act, manipulation, regulation, Artificial Intelligence Law, Oikeustieteen maisterin koulutusohjelma, Helsinki, Master's Programme in Law, Helsinki, Magisterprogrammet i rättsv",
+      "summary": "Dark patterns are interface design practices that steer users towards decisions they might not otherwise make. They have been addressed under several areas of EU law, including the Unfair Commercial Practices Directive, the General Data Protection Regulation, the Digital Markets Act, the Digital Services Act and the Data Act. The swift development of artificial intelligence has introduced new poss",
+      "score": 19,
+      "topics": [
+        "Tietosuoja",
+        "Datasääntely"
+      ],
+      "tags": [
+        "AI Act",
+        "data act",
+        "data protection"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Traficomin Kyberturvallisuuskeskus osallistui Naton järjestämään Cyber Coalition 2026 -harjoitukseen",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/traficomin-kyberturvallisuuskeskus-osallistui-naton-jarjestamaan-cyber-coalition-2026-harjoitukseen?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "Liikenne- ja viestintävirasto Traficomin Kyberturvallisuuskeskus osallistui Cyber Coalition 26 -harjoitukseen jo suunnitteluvaiheesta lähtien. Yhteinen valmistelu takasi onnistuneen lopputuloksen kehittäen viranomaisten yhteistoimintaa kyberuhkiin vastaamisessa.",
+      "score": 16,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus",
+        "cyber"
+      ]
+    },
+    {
+      "court": "EP",
+      "source": "Euroopan parlamentti, lehdistötiedotteet",
+      "title": "Press release - Made in EU: MEPs propose changes to landmark EU industry protection law",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384/",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "The Internal Market, Industry and Trade committees have adopted their negotiating position on the Industrial Accelerator Act to help the European strategic manufacturing industry. Committee on the Internal Market and Consumer Protection Committee on International Trade Committee on Industry, Research and Energy Source : © European Union, 2026 - EP",
+      "score": 13,
+      "topics": [
+        "Datasääntely"
+      ],
+      "tags": [
+        "DMA"
+      ]
+    },
+    {
+      "court": "EP",
+      "source": "Euroopan parlamentti, lehdistötiedotteet",
+      "title": "Press release - Industrial Accelerator Act: quotes from key MEPs",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49398/",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "Statements by Parliament’s co-rapporteurs after the joint committee’s approval of Parliament’s position on the EU’s landmark industry protection law. Committee on the Internal Market and Consumer Protection Committee on International Trade Committee on Industry, Research and Energy Source : © European Union, 2026 - EP",
+      "score": 13,
+      "topics": [
+        "Datasääntely"
+      ],
+      "tags": [
+        "DMA"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Data Protection Day 2027 - Protecting the vulnerable",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Latest episode of Newsletter Digest is out",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "International Organisations Workshop 2026: Supervisor's blog post",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "New EDPS Newsletter out now",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
+    {
       "court": "Traficom",
       "source": "Traficom",
       "title": "Traficomin Kyberturvallisuuskeskus varoittaa Suomessa tietomurtoihin käytetystä palvelinhaavoittuvuudesta",
@@ -331,6 +492,22 @@
     {
       "court": "IAPP",
       "source": "IAPP",
+      "title": "US House subcommittee hearing foreshadows 2027 policy debates on major AI, cybersecurity needs",
+      "url": "https://iapp.org/news/a/us-house-subcommittee-hearing-foreshadows-2027-policy-debates-on-major-ai-cybersecurity-needs",
+      "date": "2026-12-11",
+      "keywords": "",
+      "summary": "",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "cyber"
+      ]
+    },
+    {
+      "court": "IAPP",
+      "source": "IAPP",
       "title": "Notes from the IAPP Canada: Alberta's 23andMe decision and relational privacy risk",
       "url": "https://iapp.org/news/a/notes-from-the-iapp-canada-albertas-23andme-decision-and-relational-privacy-risk",
       "date": "2026-12-11",
@@ -342,99 +519,6 @@
       ],
       "tags": [
         "privacy"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
-      "date": "2026-12-11",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "data protection"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Data Protection Day 2027 - Protecting the vulnerable",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
-      "date": "2026-12-11",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "data protection"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Latest episode of Newsletter Digest is out",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out",
-      "date": "2026-12-11",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "International Organisations Workshop 2026: Supervisor's blog post",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
-      "date": "2026-12-11",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "New EDPS Newsletter out now",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now",
-      "date": "2026-12-11",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
-      "date": "2026-12-11",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "data protection"
       ]
     },
     {
@@ -457,7 +541,7 @@
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Microsoft .NET Frameworkin kriittistä NemesIIS-haavoittuvuutta käytetään hyökkäyksissä, tietomurtoja myös Suomessa",
-      "url": "https://www.kyberturvallisuuskeskus.fi/fi/varoitukset/varoitus-2026-2?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/varoitukset/microsoft-net-frameworkin-kriittista-nemesiis-haavoittuvuutta-kaytetaan-hyokkayksissa-tietomurtoja-myos-suomessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
       "date": "2026-12-10",
       "keywords": "",
       "summary": "Kyberturvallisuuskeskus on saanut useita ilmoituksia Microsoft .NET Frameworkin kriittisen haavoittuvuuden aktiivisesta hyväksikäytöstä Suomessa. Haavoittuvuuden avulla tunnistautumaton hyökkääjä voi suorittaa haluamaansa koodia IIS-palvelimella. Hyväksikäyttöä on havaittu laajasti eri puolilla maailmaa ja Suomessa. Kehotamme organisaatioita asentamaan Microsoftin joulukuun .NET Framework -tietotu",
@@ -469,38 +553,6 @@
         "tärkeä",
         "kyberturvallisuus",
         "tietomurto"
-      ]
-    },
-    {
-      "court": "Traficom",
-      "source": "Traficom",
-      "title": "Tekoäly nopeuttaa kyberhyökkäyksiä ja lyhentää reagointiaikaa",
-      "url": "https://www.traficom.fi/fi/uutiset/tekoaly-nopeuttaa-kyberhyokkayksia-ja-lyhentaa-reagointiaikaa",
-      "date": "2026-12-10",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "kyberhyökkäy"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Tekoäly nopeuttaa kyberhyökkäyksiä ja lyhentää reagointiaikaa – Traficomin selvitys kokoaa oppeja tekoälyä hyödyntäneistä kyberhyökkäyksistä ja antaa organisaatioille käytännön suosituksia varautumise",
-      "url": "https://www.edilex.fi/uutiset/104525",
-      "date": "2026-12-10",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "kyberhyökkäy"
       ]
     },
     {
@@ -746,22 +798,6 @@
       ]
     },
     {
-      "court": "IAPP",
-      "source": "IAPP",
-      "title": "US House subcommittee weighs AI policy options amid growing cyber incidents",
-      "url": "https://iapp.org/news/a/us-house-subcommittee-weighs-ai-policy-options-amid-growing-cyber-incidents",
-      "date": "2026-12-03",
-      "keywords": "",
-      "summary": "",
-      "score": 13,
-      "topics": [
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "cyber"
-      ]
-    },
-    {
       "court": "Säädöskokoelma",
       "source": "Finlex, säädöskokoelma",
       "title": "1115/2026, Laki kyberturvallisuuslain 17 §:n muuttamisesta",
@@ -800,7 +836,7 @@
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus",
-      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-41?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/shibboleth-opensaml-kirjastossa-kriittinen-tunnistautumisen-ohittava-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
       "date": "2026-12-01",
       "keywords": "",
       "summary": "Shibboleth Service Provider tunnistautumispalvelun OpenSAML-kirjastossa on havaittu tunnistautumisen ohittamisen mahdollistava kriittinen haavoittuvuus. Kyberturvallisuuskeskus suosittelee että Shibboleth OpenSAML-kirjastoa käyttävien tunnistautumispalveluiden ylläpitäjät päivittävät välittömästi palvelun uusimpaan versioon.",
@@ -896,22 +932,6 @@
       ]
     },
     {
-      "court": "Asianajajaliitto",
-      "source": "Suomen Asianajajaliitto",
-      "title": "Laamannin arvonimi asianajaja Markku Fredmanille",
-      "url": "https://asianajajat.fi/2026/11/27/laamannin-arvonimi-asianajaja-markku-fredmanille/",
-      "date": "2026-11-27",
-      "keywords": "",
-      "summary": "Artikkeli  julkaistiin ensimmäisen kerran Suomen Asianajajat .",
-      "score": 13,
-      "topics": [
-        "Datasääntely"
-      ],
-      "tags": [
-        "DMA"
-      ]
-    },
-    {
       "court": "EDPB",
       "source": "Euroopan tietosuojaneuvosto (EDPB)",
       "title": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
@@ -966,7 +986,7 @@
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "GL.iNetin pilvipalveluun kohdistunut toimitusketjuhyökkäys, altistanut käyttäjien laitteet haitalliselle koodille",
-      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-40?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/glinetin-pilvipalveluun-kohdistunut-toimitusketjuhyokkays-altistanut-kayttajien-laitteet-haitalliselle-koodille?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
       "date": "2026-11-23",
       "keywords": "",
       "summary": "GL.iNetin GoodCloud-etähallintapalveluun on kohdistunut toimitusketjuhyökkäys ja tätä on hyödynnetty haittaohjelmien asentamiseen GL.iNet-reitittimiin ja -KVM-laitteisiin.  Kyberturvallisuuskeskus suosittelee, että GL.iNet-laitteiden omistajat tarkistavat laitteensa haittaohjelmien varalta, asentavat mallikohtaisen vakaan tietoturvapäivityksen ja kytkevät GoodCloud-pilvihallinnan pois päältä, jos ",
@@ -1465,7 +1485,7 @@
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Cisco Secure Email Gateway -tuotteessa kriittinen hyväksikäytetty haavoittuvuus",
-      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuus-2026-36?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/cisco-secure-email-gateway-tuotteessa-kriittinen-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
       "date": "2026-10-14",
       "keywords": "",
       "summary": "Cisco Secure Email Gatewayn -tuotteessa on kriittinen hyväksikäytetty haavoittuvuus, jonka avulla hyökkääjä voi suorittaa komentoja laitteen käyttöjärjestelmässä pääkäyttäjän oikeuksilla.",
@@ -1530,7 +1550,7 @@
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Ivanti Connect Secure -tuotteissa hyväksikäytetty haavoittuvuus",
-      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-35?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/ivanti-connect-secure-tuotteissa-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
       "date": "2026-10-13",
       "keywords": "",
       "summary": "Ivanti on julkaissut haavoittuvuuspäivityksen Ivanti Connect Secure -tuotteen haavoittuvuuteen CVE-2026-104935. Haavoittuvuutta  käytetään aktiivisesti hyväksi. Organisaatioiden tulee päivittää tuote viimeistään nyt ja tarkastaa, ettei hyväksikäyttöä ole tapahtunut.",
@@ -1580,7 +1600,7 @@
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Atlassian-tuotteissa kriittinen hyväksikäytetty tiedostojenlukuhaavoittuvuus",
-      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/haavoittuvuus-2026-33?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/atlassian-tuotteissa-kriittinen-hyvaksikaytetty-tiedostojenlukuhaavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
       "date": "2026-10-08",
       "keywords": "",
       "summary": "Atlanssian-tuotteissa on kriittinen hyväksikäytetty haavoittuvuus, jonka avulla hyökkääjä voi lukea Atlassian-sovelluksen hakemistossa sijaitsevia tiedostoja ilman tunnistautumista.",
@@ -1793,22 +1813,6 @@
     {
       "court": "Säädöskokoelma",
       "source": "Finlex, säädöskokoelma",
-      "title": "791/2026, Laki henkilötietojen käsittelystä Rikosseuraamuslaitoksessa annetun lain muuttamisesta",
-      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/791",
-      "date": "2026-09-08",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "henkilötiet"
-      ]
-    },
-    {
-      "court": "Säädöskokoelma",
-      "source": "Finlex, säädöskokoelma",
       "title": "785/2026, Laki kyberturvallisuuslain 26 §:n ja liitteen I muuttamisesta",
       "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/785",
       "date": "2026-09-07",
@@ -1902,40 +1906,6 @@
       ],
       "tags": [
         "kyberturvallisuus"
-      ]
-    },
-    {
-      "court": "Kyberturvallisuuskeskus",
-      "source": "Kyberturvallisuuskeskus",
-      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 33/2026",
-      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-332026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
-      "date": "2026-08-14",
-      "keywords": "",
-      "summary": "Tällä viikolla kerromme tietomurroista, joissa verkkosivupalvelimet on valjastettu jakamaan haittaohjelmia verkkosivujen selaajille. Yksinkertaiset varotoimet auttavat suojautumaan haittaohjelman uhkaa vastaan. Kehotamme myös valppauteen pikaviestinpalvelun uusia ominaisuuksia käyttäessä.\nLisäksi tällä viikolla julkaistu heinäkuun Kybersää osoittaa sateisen syksyn merkkejä.",
-      "score": 13,
-      "topics": [
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "kyberturvallisuus"
-      ]
-    },
-    {
-      "court": "Kyberturvallisuuskeskus",
-      "source": "Kyberturvallisuuskeskus",
-      "title": "Heinäkuun Kybersää 2026",
-      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/heinakuun-kybersaa-2026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
-      "date": "2026-08-13",
-      "keywords": "",
-      "summary": "Heinäkuussa kyberin kentällä nähtiin saderrintamia. Kyberturvallisuuskeskukselle tehtyjen kiristyshaittaohjelmailmoitusten määrä kasvoi. Myös haavoittuvuuksien määrä on jatkuvassa nousussa, mikä näkyy myös Kyberturvallisuuskeskuksen jakamien haavoittuvuustiedotteiden määrässä.",
-      "score": 19,
-      "topics": [
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "kyberturvallisuus",
-        "haavoittuvuus",
-        "kiristyshaittaohjelma"
       ]
     }
   ]

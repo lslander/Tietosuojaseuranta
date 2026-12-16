@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T22:30:33",
+  "generated": "2026-12-16T01:07:12",
   "window_days": 120,
   "sources": [
     {
@@ -103,7 +103,7 @@
       "name": "Finlex, säädöskokoelma",
       "court": "Säädöskokoelma",
       "ok": true,
-      "fetched": 25,
+      "fetched": 30,
       "error": ""
     },
     {
@@ -159,7 +159,7 @@
       "name": "Euroopan tietosuojaneuvosto (EDPB)",
       "court": "EDPB",
       "ok": true,
-      "fetched": 10,
+      "fetched": 0,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-09-30"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-02"
     },
     {
       "id": "utupub",
@@ -215,7 +215,7 @@
       "name": "eRepo (Itä-Suomen yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 27,
+      "fetched": 26,
       "error": ""
     },
     {
@@ -239,7 +239,7 @@
       "name": "Osuva (Vaasan yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 26,
+      "fetched": 25,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 76,
+      "fetched": 80,
       "error": ""
     },
     {
@@ -292,6 +292,115 @@
     }
   ],
   "items": [
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Data Protection Day 2027 - Protecting the vulnerable",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Latest episode of Newsletter Digest is out",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "International Organisations Workshop 2026: Supervisor's blog post",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "New EDPS Newsletter out now",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Eduskunta hyväksyi perustuslain yksityiselämän suojan muuttamista koskevan lakiehdotuksen kiireellisenä",
+      "url": "https://www.edilex.fi/uutiset/104627",
+      "date": "2026-12-15",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "yksityiselämän suoja"
+      ]
+    },
     {
       "court": "Julkaisu",
       "source": "Helda (Helsingin yliopisto)",
@@ -358,117 +467,6 @@
       ],
       "tags": [
         "DMA"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
-      "date": "2026-12-14",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "data protection"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Data Protection Day 2027 - Protecting the vulnerable",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
-      "date": "2026-12-14",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "data protection"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Latest episode of Newsletter Digest is out",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out",
-      "date": "2026-12-14",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "International Organisations Workshop 2026: Supervisor's blog post",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
-      "date": "2026-12-14",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "New EDPS Newsletter out now",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now",
-      "date": "2026-12-14",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
-      "date": "2026-12-14",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "data protection"
-      ]
-    },
-    {
-      "court": "Traficom",
-      "source": "Traficom",
-      "title": "Traficomin Kyberturvallisuuskeskus varoittaa Suomessa tietomurtoihin käytetystä palvelinhaavoittuvuudesta",
-      "url": "https://www.traficom.fi/fi/uutiset/traficomin-kyberturvallisuuskeskus-varoittaa-suomessa-tietomurtoihin-kaytetysta-palvelinhaavoittuvuudesta",
-      "date": "2026-12-11",
-      "keywords": "",
-      "summary": "",
-      "score": 38,
-      "topics": [
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "tärkeä",
-        "kyberturvallisuus",
-        "tietomurto"
       ]
     },
     {
@@ -620,6 +618,22 @@
       ]
     },
     {
+      "court": "IAPP",
+      "source": "IAPP",
+      "title": "Regulating through platform design: A normative assessment of the DSA's Article 28 and the age-assurance turn",
+      "url": "https://iapp.org/news/a/regulating-through-platform-design-a-normative-assessment-of-the-dsas-article-28-and-the-age-assurance-turn",
+      "date": "2026-12-09",
+      "keywords": "",
+      "summary": "",
+      "score": 13,
+      "topics": [
+        "Datasääntely"
+      ],
+      "tags": [
+        "DSA"
+      ]
+    },
+    {
       "court": "EU-komissio",
       "source": "Komissio, digitaalinen strategia",
       "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
@@ -750,22 +764,6 @@
       ]
     },
     {
-      "court": "Julkaisu",
-      "source": "Osuva (Vaasan yliopisto)",
-      "title": "Alaikäisten hyvinvointi EU:n digipalvelusäädöksessä : Verkkoalustojen velvollisuudet alaikäisten hyvinvoinnin suojaamiseksi",
-      "url": "https://osuva.uwasa.fi/handle/11111/21711",
-      "date": "2026-12-04",
-      "keywords": "lainsäädäntö, alaikäiset, hyvinvointi, oikeudellinen sääntely, riskit, nuoret, kansainväliset sopimukset, oikeudet, perusoikeudet, lapset (ikäryhmät), fi=Julkisoikeus|en=Public Law|, fi=Hallintotieteiden kandidaattiohjelma|en=Bachelor Programme in Administrative Sciences|",
-      "summary": "Alaikäiset käyttävät nykyään erilaisia verkkoalustoja, jotka tarjoavat mahdollisuuksia muun muassa yhteydenpitoon, tiedonsaantiin ja osallistumiseen. Verkkoalustojen käyttöön liittyy kuitenkin myös riskejä, jotka voivat vaikuttaa kielteisesti alaikäisten hyvinvointiin ja kehitykseen. Euroopan unionin digipalvelusäädös (EU) 2022/2065 sisältää useita verkkoalustoille asetettuja velvollisuuksia, joid",
-      "score": 13,
-      "topics": [
-        "Datasääntely"
-      ],
-      "tags": [
-        "digipalvelusäädös"
-      ]
-    },
-    {
       "court": "Asianajajaliitto",
       "source": "Suomen Asianajajaliitto",
       "title": "Lausunto sähköisen viestinnän tietosuojadirektiivin kansallisia laajennuksia koskevasta arviomuistioluonnoksesta",
@@ -779,22 +777,6 @@
       ],
       "tags": [
         "tietosuoja"
-      ]
-    },
-    {
-      "court": "IAPP",
-      "source": "IAPP",
-      "title": "Notes from the IAPP Europe: New digital initiatives, AI litigation and developments in cyber",
-      "url": "https://iapp.org/news/a/notes-from-the-iapp-europe-new-digital-initiatives-ai-litigation-and-developments-in-cyber",
-      "date": "2026-12-03",
-      "keywords": "",
-      "summary": "",
-      "score": 13,
-      "topics": [
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "cyber"
       ]
     },
     {
@@ -932,22 +914,6 @@
       ]
     },
     {
-      "court": "EDPB",
-      "source": "Euroopan tietosuojaneuvosto (EDPB)",
-      "title": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
-      "url": "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en",
-      "date": "2026-11-26",
-      "keywords": "",
-      "summary": "ikerinar Thu, 26/11/2026 - 09:39",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "GDPR"
-      ]
-    },
-    {
       "court": "Julkaisu",
       "source": "Osuva (Vaasan yliopisto)",
       "title": "Kyberturvallisuus ihmisten, teknologian ja organisaation yhteispelinä ; Dokumenttianalyysi kansallisen ohjauksen sosioteknisistä ulottuvuuksista hyvinvointialueiden tietoturva- ja tietosuojalinjauksissa",
@@ -963,23 +929,6 @@
       "tags": [
         "tietosuoja",
         "kyberturvallisuus"
-      ]
-    },
-    {
-      "court": "Julkaisu",
-      "source": "Osuva (Vaasan yliopisto)",
-      "title": "Teknologian vaikutus yksityisyyden suojaan",
-      "url": "https://osuva.uwasa.fi/handle/11111/21583",
-      "date": "2026-11-25",
-      "keywords": "yksilönsuoja, henkilötiedot, yksityisyys, perusoikeudet, ihmisoikeudet, tietosuojalaki, teknologia, valvonta, tietosuoja, fi=Julkisoikeus|en=Public Law|, fi=Hallintotieteiden maisteriohjelma|en=Master's Programme in Administrative Sciences|",
-      "summary": "Tutkimuksen aiheena on teknologian vaikutus yksityisyyden suojaan. Aihe on tänä päivänä hyvinkin ajankohtainen, koska elämme tällä hetkellä hyvin vahvasti teknologian aikakaudella ja teknologia kehittyy jatkuvasti. Aiheen ajankohtaisuutta vahvistaa myös globalisaatio; niin yritykset, viranomaiset kuin tavalliset ihmiset voivat käyttää ja julkaista henkilötietoja maailmanlaajuisesti. Tutkimuksen ai",
-      "score": 16,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja",
-        "henkilötiet"
       ]
     },
     {
@@ -1030,99 +979,6 @@
       "tags": [
         "yksityiselämän suoja"
       ]
-    },
-    {
-      "court": "EDPB",
-      "source": "Euroopan tietosuojaneuvosto (EDPB)",
-      "title": "The Norwegian Data Protection Authority fines Social Garden AS for publishing personal data without a lawful basis",
-      "url": "https://www.edpb.europa.eu/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en",
-      "date": "2026-11-19",
-      "keywords": "",
-      "summary": "ikerinar Thu, 19/11/2026 - 11:07",
-      "score": 26,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "personal data",
-        "data protection"
-      ]
-    },
-    {
-      "court": "EDPB",
-      "source": "Euroopan tietosuojaneuvosto (EDPB)",
-      "title": "Norwegian DPA fines private individual for credit check and publication of personal data without a lawful basis",
-      "url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-private-individual-for-credit-check-and-publication-of-personal-data_en",
-      "date": "2026-11-19",
-      "keywords": "",
-      "summary": "ikerinar Thu, 19/11/2026 - 10:49",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "personal data"
-      ]
-    },
-    {
-      "court": "EDPB",
-      "source": "Euroopan tietosuojaneuvosto (EDPB)",
-      "title": "EDPB and DPAs from countries and organisation with EU adequacy decision take stock of progress and set 2027 priorities",
-      "url": "https://www.edpb.europa.eu/news/edpb-and-dpas-from-countries-and-organisation-with-eu-adequacy-decision-take-stock-of-progress_en",
-      "date": "2026-11-19",
-      "keywords": "",
-      "summary": "ikerinar Thu, 19/11/2026 - 09:21",
-      "score": 23,
-      "topics": [],
-      "tags": []
-    },
-    {
-      "court": "EDPB",
-      "source": "Euroopan tietosuojaneuvosto (EDPB)",
-      "title": "Italian DPA fines a company EUR 25 500 over employee access rights and corporate email accounts",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-a-company-eur-25-500-over-employee-access-rights-and-corporate-email_en",
-      "date": "2026-11-18",
-      "keywords": "",
-      "summary": "ikerinar Wed, 18/11/2026 - 14:07",
-      "score": 23,
-      "topics": [],
-      "tags": []
-    },
-    {
-      "court": "EDPB",
-      "source": "Euroopan tietosuojaneuvosto (EDPB)",
-      "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en",
-      "date": "2026-11-18",
-      "keywords": "",
-      "summary": "ikerinar Wed, 18/11/2026 - 14:00",
-      "score": 23,
-      "topics": [],
-      "tags": []
-    },
-    {
-      "court": "EDPB",
-      "source": "Euroopan tietosuojaneuvosto (EDPB)",
-      "title": "Italian DPA fines radiology centre and IT provider a combined  EUR 28 000 for exposing patient health data",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-radiology-centre-and-it-provider-a-combined-eur-28-000-for-exposing-patient_en",
-      "date": "2026-11-18",
-      "keywords": "",
-      "summary": "ikerinar Wed, 18/11/2026 - 13:53",
-      "score": 23,
-      "topics": [],
-      "tags": []
-    },
-    {
-      "court": "EDPB",
-      "source": "Euroopan tietosuojaneuvosto (EDPB)",
-      "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en",
-      "date": "2026-11-18",
-      "keywords": "",
-      "summary": "ikerinar Wed, 18/11/2026 - 13:28",
-      "score": 23,
-      "topics": [],
-      "tags": []
     },
     {
       "court": "IAPP",
@@ -1383,25 +1239,6 @@
     {
       "court": "Julkaisu",
       "source": "Osuva (Vaasan yliopisto)",
-      "title": "Antidopingtoiminnan henkilötietojen julkisuus tietosuojan koetinkivenä – kommentti apulaistietosuojavaltuutetun päätökseen",
-      "url": "https://osuva.uwasa.fi/handle/11111/21450",
-      "date": "2026-10-28",
-      "keywords": "Doping, Henkilötieto, Tietosuoja, Tietosuojavaltuutettu, Urheilu, fi=Julkisoikeus|en=Public Law|",
-      "summary": "Kirjoituksessa tarkastellaan apulaistietosuojavaltuutetun 4.8.2026 antamaa päätöstä, jossa arvioitiin Suomen urheilun eettinen keskus SUEK ry:n menettelyä urheilijan dopingrikkomukseen liittyvien henkilötietojen julkaisemisessa. Apulaistietosuojavaltuutettu hylkäsi yleisen edun ja suostumuksen henkilötietojen käsittelyperusteena, mutta hyväksyi sopimusperusteen. Julkaiseminen todettiin kuitenkin s",
-      "score": 31,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tärkeä",
-        "tietosuoja",
-        "henkilötiet",
-        "tietosuojavaltuutet"
-      ]
-    },
-    {
-      "court": "Julkaisu",
-      "source": "Osuva (Vaasan yliopisto)",
       "title": "Doping ei poista tietosuojaa – urheilijan henkilötietojen julkaiseminen ratkaisussa C-474/24",
       "url": "https://osuva.uwasa.fi/handle/11111/21435",
       "date": "2026-10-27",
@@ -1511,22 +1348,6 @@
       ],
       "tags": [
         "henkilötiet"
-      ]
-    },
-    {
-      "court": "EDPB",
-      "source": "Euroopan tietosuojaneuvosto (EDPB)",
-      "title": "EDPB publishes statement on the data protection challenges of smart glasses",
-      "url": "https://www.edpb.europa.eu/news/edpb-publishes-statement-on-the-data-protection-challenges-of-smart-glasses_en",
-      "date": "2026-10-13",
-      "keywords": "",
-      "summary": "ikerinar Tue, 13/10/2026 - 14:13",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "data protection"
       ]
     },
     {
@@ -1694,24 +1515,6 @@
       ]
     },
     {
-      "court": "EDPB",
-      "source": "Euroopan tietosuojaneuvosto (EDPB)",
-      "title": "EDPB harmonises fining methodology and adopts final DSA-GDPR guidelines",
-      "url": "https://www.edpb.europa.eu/news/edpb-harmonises-fining-methodology-and-adopts-final-dsa-gdpr-guidelines_en",
-      "date": "2026-09-21",
-      "keywords": "",
-      "summary": "ikerinar Mon, 21/09/2026 - 11:42",
-      "score": 26,
-      "topics": [
-        "Tietosuoja",
-        "Datasääntely"
-      ],
-      "tags": [
-        "GDPR",
-        "DSA"
-      ]
-    },
-    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 38/2026",
@@ -1808,22 +1611,6 @@
       ],
       "tags": [
         "tietojenkalastelu"
-      ]
-    },
-    {
-      "court": "Säädöskokoelma",
-      "source": "Finlex, säädöskokoelma",
-      "title": "785/2026, Laki kyberturvallisuuslain 26 §:n ja liitteen I muuttamisesta",
-      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/785",
-      "date": "2026-09-07",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "kyberturvallisuus"
       ]
     },
     {

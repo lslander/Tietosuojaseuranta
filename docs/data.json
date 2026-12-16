@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T01:07:12",
+  "generated": "2026-12-16T15:57:29",
   "window_days": 120,
   "sources": [
     {
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 80,
+      "fetched": 83,
       "error": ""
     },
     {
@@ -292,6 +292,102 @@
     }
   ],
   "items": [
+    {
+      "court": "Säädöskokoelma",
+      "source": "Finlex, säädöskokoelma",
+      "title": "1220/2026, Laki henkilötietojen käsittelystä rikosasioissa ja kansallisen turvallisuuden ylläpitämisen yhteydessä annetun lain 61 §:n muuttamisesta",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1220",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 33,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "henkilötiet"
+      ]
+    },
+    {
+      "court": "Säädöskokoelma",
+      "source": "Finlex, säädöskokoelma",
+      "title": "1219/2026, Laki tietosuojalain muuttamisesta",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1219",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 33,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "tietosuoja"
+      ]
+    },
+    {
+      "court": "EU-komissio",
+      "source": "Komissio, digitaalinen strategia",
+      "title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "Anonymous (not verified) Wed, 12/16/2026 - 13:00 The European Commission has accepted AliExpress’ action plan to remedy its infringements of the Digital Services Act (DSA). The action plan, submitted by AliExpress in October, focuses on remedying its infringements related to its risk assessment and mitigation obligations under the DSA concerning the dissemination of illegal products on its marketp",
+      "score": 23,
+      "topics": [
+        "Datasääntely"
+      ],
+      "tags": [
+        "DSA"
+      ]
+    },
+    {
+      "court": "EU-komissio",
+      "source": "Komissio, digitaalinen strategia",
+      "title": "Guidelines on trusted flaggers under the Digital Services Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "Anonymous (not verified) Wed, 12/16/2026 - 11:25 The guidelines on trusted flaggers under the Digital Services Act (DSA) support the effective functioning of the mechanism and reinforce its safeguards. The Guidelines and their two annexes are available at the bottom of the page in all EU official languages. Trusted flaggers are independent entities with expertise in identifying and notifying speci",
+      "score": 23,
+      "topics": [
+        "Datasääntely"
+      ],
+      "tags": [
+        "DSA"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "EIT: Tanskassa syntyneen miehen karkottaminen Somaliaan loukkasi yksityiselämän suojaa EIT katsoi, että Tanska loukkasi EIS 8 artiklaa määrätessään maassa koko elämänsä asuneen Somalian kansalaisen ka",
+      "url": "https://www.edilex.fi/uutiset/104662",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "yksityiselämän suoja"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Komissio hyväksyi luotettuja ilmoittajia koskevat suuntaviivat digipalvelusäädöksen (DSA) nojalla Komissio hyväkysi 16.12.2026 luotettuja ilmoittajia koskevat suuntaviivat digipalvelusäädöksen (DSA) n",
+      "url": "https://www.edilex.fi/uutiset/104669",
+      "date": "2026-12-16",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Datasääntely"
+      ],
+      "tags": [
+        "DSA"
+      ]
+    },
     {
       "court": "EDPS",
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
@@ -551,22 +647,6 @@
         "tärkeä",
         "kyberturvallisuus",
         "tietomurto"
-      ]
-    },
-    {
-      "court": "EP",
-      "source": "Euroopan parlamentti, lehdistötiedotteet",
-      "title": "Press release - Digital euro deal: innovation to secure sovereignty, privacy and stability",
-      "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/",
-      "date": "2026-12-10",
-      "keywords": "",
-      "summary": "Parliament and Council have agreed on the legal framework of the digital euro, giving citizens and businesses a safe and innovative way to pay and reducing reliance on non-EU providers. Committee on Economic and Monetary Affairs Source : © European Union, 2026 - EP",
-      "score": 13,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "privacy"
       ]
     },
     {
@@ -1091,22 +1171,6 @@
       ],
       "tags": [
         "cyber"
-      ]
-    },
-    {
-      "court": "EU-komissio",
-      "source": "Komissio, digitaalinen strategia",
-      "title": "Commission preliminarily finds TikTok’s ‘For You’ feed in breach of Digital Services Act for harmful ‘rabbit holes’ effect",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-you-feed-breach-digital-services-act-harmful-rabbit-holes",
-      "date": "2026-11-06",
-      "keywords": "",
-      "summary": "Anonymous (not verified) Fri, 11/06/2026 - 12:09 The European Commission has preliminarily found TikTok in breach of the Digital Services Act (DSA) for the so-called ‘rabbit hole effect’ of its recommender system. TikTok's ‘For You' feed shows users a continuous stream of personalised videos, even when those are related to mental health struggles and body image. The more a user interacts with a ce",
-      "score": 23,
-      "topics": [
-        "Datasääntely"
-      ],
-      "tags": [
-        "DSA"
       ]
     },
     {

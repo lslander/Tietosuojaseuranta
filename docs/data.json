@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T15:57:29",
+  "generated": "2026-12-17T11:39:04",
   "window_days": 120,
   "sources": [
     {
@@ -183,7 +183,7 @@
       "name": "Helda (Helsingin yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 10,
+      "fetched": 9,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-02"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-03"
     },
     {
       "id": "utupub",
@@ -215,7 +215,7 @@
       "name": "eRepo (Itä-Suomen yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 26,
+      "fetched": 25,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 83,
+      "fetched": 81,
       "error": ""
     },
     {
@@ -271,7 +271,7 @@
       "name": "Kyberturvallisuuskeskus",
       "court": "Kyberturvallisuuskeskus",
       "ok": true,
-      "fetched": 426,
+      "fetched": 425,
       "error": ""
     },
     {
@@ -292,6 +292,131 @@
     }
   ],
   "items": [
+    {
+      "court": "EUT",
+      "source": "Unionin tuomioistuimen lehdistötiedotteet",
+      "title": "185/2026 : 17 December 2026 - Judgment of the Court in Joined Cases",
+      "url": "https://curia.europa.eu/site/jcms/p1_1000091287",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "C-440/24 P Latvia v Aven and C-441/24 P Latvia v Fridman Common foreign and security policy War in Ukraine: The Court of justice sets aside the judgments of the General Court concerning the restrictive measures imposed on Mr Petr Aven and Mr Mikhail Fridman",
+      "score": 13,
+      "topics": [
+        "Datasääntely"
+      ],
+      "tags": [
+        "DMA"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Signal-sovelluksen käyttäjät ovat tietojenkalastelun kohteena",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/signal-sovelluksen-kayttajat-ovat-tietojenkalastelun-kohteena?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "Traficom muistuttaa Signal-sovelluksen turvallisesta käytöstä. Hyökkääjät tavoittelevat käyttäjien tilejä ja pääsyä aiempaan viestihistoriaan.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "tietojenkalastelu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Data Protection Day 2027 - Protecting the vulnerable",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Latest episode of Newsletter Digest is out",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "International Organisations Workshop 2026: Supervisor's blog post",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "New EDPS Newsletter out now",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
     {
       "court": "Säädöskokoelma",
       "source": "Finlex, säädöskokoelma",
@@ -359,7 +484,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "EIT: Tanskassa syntyneen miehen karkottaminen Somaliaan loukkasi yksityiselämän suojaa EIT katsoi, että Tanska loukkasi EIS 8 artiklaa määrätessään maassa koko elämänsä asuneen Somalian kansalaisen ka",
+      "title": "EIT: Tanskassa syntyneen miehen karkottaminen Somaliaan loukkasi yksityiselämän suojaa",
       "url": "https://www.edilex.fi/uutiset/104662",
       "date": "2026-12-16",
       "keywords": "",
@@ -375,7 +500,7 @@
     {
       "court": "Edilex",
       "source": "Edilex, uutiset",
-      "title": "Komissio hyväksyi luotettuja ilmoittajia koskevat suuntaviivat digipalvelusäädöksen (DSA) nojalla Komissio hyväkysi 16.12.2026 luotettuja ilmoittajia koskevat suuntaviivat digipalvelusäädöksen (DSA) n",
+      "title": "Komissio hyväksyi luotettuja ilmoittajia koskevat suuntaviivat digipalvelusäädöksen (DSA) nojalla",
       "url": "https://www.edilex.fi/uutiset/104669",
       "date": "2026-12-16",
       "keywords": "",
@@ -389,112 +514,19 @@
       ]
     },
     {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
+      "court": "EP",
+      "source": "Euroopan parlamentti, lehdistötiedotteet",
+      "title": "Press release - Metsola to EU leaders: “Our resolve and support to Ukraine must continue”",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49438/",
       "date": "2026-12-16",
       "keywords": "",
-      "summary": "",
-      "score": 23,
+      "summary": "At the European Council, President Roberta Metsola outlined the legislation that Parliament delivered as part of the One Europe, One Market roadmap. Source : © European Union, 2026 - EP",
+      "score": 13,
       "topics": [
-        "Tietosuoja"
+        "Datasääntely"
       ],
       "tags": [
-        "pvm arvioitu",
-        "data protection"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Data Protection Day 2027 - Protecting the vulnerable",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
-      "date": "2026-12-16",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "data protection"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Latest episode of Newsletter Digest is out",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out",
-      "date": "2026-12-16",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "International Organisations Workshop 2026: Supervisor's blog post",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
-      "date": "2026-12-16",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "New EDPS Newsletter out now",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-edps-newsletter-out-now",
-      "date": "2026-12-16",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam",
-      "date": "2026-12-16",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "data protection"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Eduskunta hyväksyi perustuslain yksityiselämän suojan muuttamista koskevan lakiehdotuksen kiireellisenä",
-      "url": "https://www.edilex.fi/uutiset/104627",
-      "date": "2026-12-15",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "yksityiselämän suoja"
+        "DMA"
       ]
     },
     {
@@ -682,22 +714,6 @@
       ]
     },
     {
-      "court": "EUT",
-      "source": "Unionin tuomioistuimen lehdistötiedotteet",
-      "title": "176/2026 : 9 December 2026 - Judgment of the General Court in Case T-8/24",
-      "url": "https://curia.europa.eu/site/jcms/p1_1000090477",
-      "date": "2026-12-09",
-      "keywords": "",
-      "summary": "Meta Platforms Ireland v European Data Protection Board Law governing the institutions Targeted advertising on Facebook and Instagram: The General Court upholds a decision of the European Data Protection Board (EDPB) concerning Meta as lawful",
-      "score": 13,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "data protection"
-      ]
-    },
-    {
       "court": "IAPP",
       "source": "IAPP",
       "title": "Regulating through platform design: A normative assessment of the DSA's Article 28 and the age-assurance turn",
@@ -873,25 +889,6 @@
       ],
       "tags": [
         "kyberturvallisuus"
-      ]
-    },
-    {
-      "court": "Julkaisu",
-      "source": "eRepo (Itä-Suomen yliopisto)",
-      "title": "Datasäädös osana EU:n digi- ja datasääntelykokonaisuutta: datan jakamisvelvoite yritysten välillä",
-      "url": "https://erepo.uef.fi/handle/123456789/40548",
-      "date": "2026-12-01",
-      "keywords": "oikeustiede, lainoppi, datasäädös, datan jakaminen, data, EU-oikeus, digisääntely, datasääntely, oikeustiede, law, data, lainsäädäntö, tietosuoja, EU-oikeus, yritykset, data, legislation, data protection, EU law, enterprises, data, lagstiftning, dataskydd, EU-rätt, företag",
-      "summary": "",
-      "score": 19,
-      "topics": [
-        "Tietosuoja",
-        "Datasääntely"
-      ],
-      "tags": [
-        "tietosuoja",
-        "datasäädös",
-        "data protection"
       ]
     },
     {

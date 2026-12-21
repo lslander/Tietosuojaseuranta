@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T11:17:00",
+  "generated": "2026-12-21T12:58:57",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 9,
+      "fetched": 10,
       "error": ""
     },
     {
@@ -150,9 +150,9 @@
       "id": "traficom",
       "name": "Traficom",
       "court": "Traficom",
-      "ok": false,
-      "fetched": 0,
-      "error": "HTTPSConnectionPool(host='www.traficom.fi', port=443): Max retries exceeded with url: /fi/uutishuone (Caused by ResponseError('too many 503 error responses'))"
+      "ok": true,
+      "fetched": 3,
+      "error": ""
     },
     {
       "id": "edpb",
@@ -183,7 +183,7 @@
       "name": "Helda (Helsingin yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 9,
+      "fetched": 8,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-04"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-07"
     },
     {
       "id": "utupub",
@@ -215,7 +215,7 @@
       "name": "eRepo (Itä-Suomen yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 26,
+      "fetched": 25,
       "error": ""
     },
     {
@@ -239,7 +239,7 @@
       "name": "Osuva (Vaasan yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 28,
+      "fetched": 29,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 81,
+      "fetched": 84,
       "error": ""
     },
     {
@@ -262,17 +262,17 @@
       "id": "asianajajat",
       "name": "Suomen Asianajajaliitto",
       "court": "Asianajajaliitto",
-      "ok": true,
-      "fetched": 10,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "HTTPSConnectionPool(host='asianajajat.fi', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='asianajajat.fi', port=443): Failed to establish a new c"
     },
     {
       "id": "kyberturva",
       "name": "Kyberturvallisuuskeskus",
       "court": "Kyberturvallisuuskeskus",
-      "ok": false,
-      "fetched": 0,
-      "error": "HTTPSConnectionPool(host='www.kyberturvallisuuskeskus.fi', port=443): Max retries exceeded with url: /feed/rss/fi (Caused by ResponseError('too many 503 error responses'))"
+      "ok": true,
+      "fetched": 426,
+      "error": ""
     },
     {
       "id": "enisa-news",
@@ -297,7 +297,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
       "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -314,7 +314,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "Data Protection Day 2027 - Protecting the vulnerable",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -331,7 +331,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "New TechDispatch Talks on secured multi-party computation is out!",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -345,7 +345,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS releases guidance on derogations to transfer personal data outside the EU",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -362,7 +362,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "Latest episode of Newsletter Digest is out",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -376,13 +376,49 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "International Organisations Workshop 2026: Supervisor's blog post",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "keywords": "",
       "summary": "",
       "score": 23,
       "topics": [],
       "tags": [
         "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 51/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-512026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-12-18",
+      "keywords": "",
+      "summary": "Tämän vuoden viimeisessä viikkokatsauksessa kerromme kriittisestä NemesIIS-haavoittuvuudesta. Haavoittuvuuteen liittyviä tietomurtoja ja murtoyrityksiä on ilmoitettu meille jo yli 80. Lisäksi varoitamme Signal-sovelluksen käyttäjiin kohdistuvasta tietojenkalastelusta ja kerromme marraskuun Kybersäästä, Naton Cyber Coalition 2026 -harjoituksesta sekä uudesta Opi uhkamallintamaan -videosarjasta.",
+      "score": 34,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "tärkeä",
+        "kyberturvallisuus",
+        "tietomurto",
+        "tietojenkalastelu",
+        "cyber"
+      ]
+    },
+    {
+      "court": "ENISA",
+      "source": "ENISA, uutiset",
+      "title": "Joint statement on the increased level of cyber threat activities across the Union",
+      "url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union",
+      "date": "2026-12-18",
+      "keywords": "",
+      "summary": "",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "cyber"
       ]
     },
     {
@@ -433,6 +469,22 @@
       ],
       "tags": [
         "profilointi"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Signal-sovelluksen käyttäjät ovat tietojenkalastelun kohteena",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/signal-sovelluksen-kayttajat-ovat-tietojenkalastelun-kohteena?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "Traficom muistuttaa Signal-sovelluksen turvallisesta käytöstä. Hyökkääjät tavoittelevat käyttäjien tilejä ja pääsyä aiempaan viestihistoriaan.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "tietojenkalastelu"
       ]
     },
     {
@@ -516,6 +568,22 @@
       ]
     },
     {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Eduskunta hyväksyi perustuslain yksityiselämän suojan muuttamista koskevan lakiehdotuksen kiireellisenä",
+      "url": "https://www.edilex.fi/uutiset/104627",
+      "date": "2026-12-15",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "yksityiselämän suoja"
+      ]
+    },
+    {
       "court": "Julkaisu",
       "source": "Helda (Helsingin yliopisto)",
       "title": "From a design choice to a prohibited AI practice?  : Dark patterns and the threshold of Article 5(1)(a) of the AI Act",
@@ -535,6 +603,23 @@
       ]
     },
     {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Traficomin Kyberturvallisuuskeskus osallistui Naton järjestämään Cyber Coalition 2026 -harjoitukseen",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/traficomin-kyberturvallisuuskeskus-osallistui-naton-jarjestamaan-cyber-coalition-2026-harjoitukseen?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-12-14",
+      "keywords": "",
+      "summary": "Liikenne- ja viestintävirasto Traficomin Kyberturvallisuuskeskus osallistui Cyber Coalition 26 -harjoitukseen jo suunnitteluvaiheesta lähtien. Yhteinen valmistelu takasi onnistuneen lopputuloksen kehittäen viranomaisten yhteistoimintaa kyberuhkiin vastaamisessa.",
+      "score": 16,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus",
+        "cyber"
+      ]
+    },
+    {
       "court": "EP",
       "source": "Euroopan parlamentti, lehdistötiedotteet",
       "title": "Press release - Made in EU: MEPs propose changes to landmark EU industry protection law",
@@ -548,6 +633,24 @@
       ],
       "tags": [
         "DMA"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 50/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-502026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-12-11",
+      "keywords": "",
+      "summary": "Microsoft .NET Frameworkin haavoittuvuutta käytetään aktiivisesti hyväksi tietomurtoihin myös Suomessa. Tuotteet on päivitettävä viipymättä ja samalla tarkistettava mahdollisen tietomurron jäljet. Julkaisimme haavoittuvuudesta varoituksen. Tällä viikolla muistutamme myös kvanttiturvallisen salauksen käyttöönotosta ja uudesta tekoälyselvityksestä.",
+      "score": 28,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "tärkeä",
+        "kyberturvallisuus",
+        "tietomurto"
       ]
     },
     {
@@ -596,6 +699,24 @@
       ],
       "tags": [
         "henkilötiet"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Microsoft .NET Frameworkin kriittistä NemesIIS-haavoittuvuutta käytetään hyökkäyksissä, tietomurtoja myös Suomessa",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/varoitukset/microsoft-net-frameworkin-kriittista-nemesiis-haavoittuvuutta-kaytetaan-hyokkayksissa-tietomurtoja-myos-suomessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-12-10",
+      "keywords": "",
+      "summary": "Kyberturvallisuuskeskus on saanut useita ilmoituksia Microsoft .NET Frameworkin kriittisen haavoittuvuuden aktiivisesta hyväksikäytöstä Suomessa. Haavoittuvuuden avulla tunnistautumaton hyökkääjä voi suorittaa haluamaansa koodia IIS-palvelimella. Hyväksikäyttöä on havaittu laajasti eri puolilla maailmaa ja Suomessa. Kehotamme organisaatioita asentamaan Microsoftin joulukuun .NET Framework -tietotu",
+      "score": 28,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "tärkeä",
+        "kyberturvallisuus",
+        "tietomurto"
       ]
     },
     {
@@ -663,6 +784,22 @@
       ]
     },
     {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Traficomin Kyberturvallisuuskeskus suosittelee nopeuttamaan siirtymää kvanttiturvalliseen salaukseen",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/traficomin-kyberturvallisuuskeskus-suosittelee-nopeuttamaan-siirtymaa-kvanttiturvalliseen-salaukseen?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-12-08",
+      "keywords": "",
+      "summary": "Tekoälyn kehitys lisää tarvetta varautua salausmenetelmien turvallisuuden heikkenemiseen. Traficom suosittelee organisaatioita nopeuttamaan kvanttiturvalliseen salaukseen siirtymisen (PQC-siirtymä) valmisteluja oman riskiarvionsa pohjalta.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus"
+      ]
+    },
+    {
       "court": "Säädöskokoelma",
       "source": "Finlex, säädöskokoelma",
       "title": "1129/2026, Valtioneuvoston asetus automaattisesta tietojen hausta ja tietojenvaihdosta eurooppalaisessa poliisiyhteistyössä annetun lain ja henkilötietojen käsittelystä poliisitoimessa annetun lain eräiden säännösten kum",
@@ -695,6 +832,24 @@
       ]
     },
     {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 49/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-492026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-12-04",
+      "keywords": "",
+      "summary": "Tällä viikolla kerromme huijauksista, joissa rikolliset kalastelevat korttitietoja hotelli- ja majoitusvarausten nimissä. Lisäksi nostamme esiin marraskuussa havaitun ennätysmäärän Microsoft 365 -tilimurtoja. Kerromme myös, miten rikolliset hyödyntävät tekoälyagentteja tietomurtojen nopeuttamiseen, sekä ARTEX-työkalusta, jota on havaittu käytetyn myös Suomessa. Lisäksi pyydämme palautetta Kybertur",
+      "score": 28,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "tärkeä",
+        "kyberturvallisuus",
+        "tietomurto"
+      ]
+    },
+    {
       "court": "EU-komissio",
       "source": "Komissio, digitaalinen strategia",
       "title": "Call for evidence on the Digital Services Act evaluation",
@@ -708,22 +863,6 @@
       ],
       "tags": [
         "DSA"
-      ]
-    },
-    {
-      "court": "Asianajajaliitto",
-      "source": "Suomen Asianajajaliitto",
-      "title": "Lausunto sähköisen viestinnän tietosuojadirektiivin kansallisia laajennuksia koskevasta arviomuistioluonnoksesta",
-      "url": "https://asianajajat.fi/2026/12/04/lausunto-sahkoisen-viestinnan-tietosuojadirektiivin-kansallisia-laajennuksia-koskevasta-arviomuistioluonnoksesta/",
-      "date": "2026-12-04",
-      "keywords": "",
-      "summary": "Artikkeli  julkaistiin ensimmäisen kerran Suomen Asianajajat .",
-      "score": 13,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja"
       ]
     },
     {
@@ -743,22 +882,20 @@
       ]
     },
     {
-      "court": "Julkaisu",
-      "source": "eRepo (Itä-Suomen yliopisto)",
-      "title": "Datasäädös osana EU:n digi- ja datasääntelykokonaisuutta: datan jakamisvelvoite yritysten välillä",
-      "url": "https://erepo.uef.fi/handle/123456789/40548",
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/shibboleth-opensaml-kirjastossa-kriittinen-tunnistautumisen-ohittava-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
       "date": "2026-12-01",
-      "keywords": "oikeustiede, lainoppi, datasäädös, datan jakaminen, data, EU-oikeus, digisääntely, datasääntely, oikeustiede, law, data, lainsäädäntö, tietosuoja, EU-oikeus, yritykset, data, legislation, data protection, EU law, enterprises, data, lagstiftning, dataskydd, EU-rätt, företag",
-      "summary": "",
-      "score": 19,
+      "keywords": "",
+      "summary": "Shibboleth Service Provider tunnistautumispalvelun OpenSAML-kirjastossa on havaittu tunnistautumisen ohittamisen mahdollistava kriittinen haavoittuvuus. Kyberturvallisuuskeskus suosittelee että Shibboleth OpenSAML-kirjastoa käyttävien tunnistautumispalveluiden ylläpitäjät päivittävät välittömästi palvelun uusimpaan versioon.",
+      "score": 16,
       "topics": [
-        "Tietosuoja",
-        "Datasääntely"
+        "Kyberturvallisuus"
       ],
       "tags": [
-        "tietosuoja",
-        "datasäädös",
-        "data protection"
+        "kyberturvallisuus",
+        "haavoittuvuus"
       ]
     },
     {
@@ -826,6 +963,24 @@
       ]
     },
     {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 48/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-482026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-11-27",
+      "keywords": "",
+      "summary": "M365-tunnusten tietomurrot ovat lisääntyneet merkittävästi. Tietomurtoihin käytetään huijausviestejä, jotka johtavat laitekoodikalasteluun. Huijausketju voi alkaa viattoman näköisellä tarjouspyynnöllä. Tällä viikolla kerromme lisäksi älylaitteiden turvallisesta hankinnasta, reitittimien haavoittuvuudesta ja maanantaina järjestetystä arjen kyberturvallisuuden yleisötilaisuudesta.",
+      "score": 28,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "tärkeä",
+        "kyberturvallisuus",
+        "tietomurto"
+      ]
+    },
+    {
       "court": "Julkaisu",
       "source": "Osuva (Vaasan yliopisto)",
       "title": "Kyberturvallisuus ihmisten, teknologian ja organisaation yhteispelinä ; Dokumenttianalyysi kansallisen ohjauksen sosioteknisistä ulottuvuuksista hyvinvointialueiden tietoturva- ja tietosuojalinjauksissa",
@@ -841,6 +996,39 @@
       "tags": [
         "tietosuoja",
         "kyberturvallisuus"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "GL.iNetin pilvipalveluun kohdistunut toimitusketjuhyökkäys, altistanut käyttäjien laitteet haitalliselle koodille",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/glinetin-pilvipalveluun-kohdistunut-toimitusketjuhyokkays-altistanut-kayttajien-laitteet-haitalliselle-koodille?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-11-23",
+      "keywords": "",
+      "summary": "GL.iNetin GoodCloud-etähallintapalveluun on kohdistunut toimitusketjuhyökkäys ja tätä on hyödynnetty haittaohjelmien asentamiseen GL.iNet-reitittimiin ja -KVM-laitteisiin.  Kyberturvallisuuskeskus suosittelee, että GL.iNet-laitteiden omistajat tarkistavat laitteensa haittaohjelmien varalta, asentavat mallikohtaisen vakaan tietoturvapäivityksen ja kytkevät GoodCloud-pilvihallinnan pois päältä, jos ",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 47/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-472026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-11-20",
+      "keywords": "",
+      "summary": "Tällä viikolla kerromme, miten rikolliset voivat hyödyntää kotitalouksien internetyhteyksiä toimintansa peittämiseen ja mitä keinoja kotikäyttäjillä on suojautua ilmiöltä. Lisäksi muistutamme turvallisesta verkko-ostamisesta Black Fridayn alla, nostamme esiin CRA-sääntelyn ajankohtaisia muutoksia, GovCyber Finland -seminaarin tallenteen sekä kokoamme yhteen viikon merkittävimmät haavoittuvuudet ja",
+      "score": 16,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus",
+        "cyber"
       ]
     },
     {
@@ -873,6 +1061,22 @@
       ],
       "tags": [
         "DSA"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 46/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-462026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-11-13",
+      "keywords": "",
+      "summary": "Tällä viikolla muistutamme kotien älylaitteiden ja verkkojen tietoturvan merkityksestä. Lisäksi varoitamme muun muassa pankkien nimissä soitetuista robottihuijauspuheluista. Katsauksessa kerrotaan myös lokakuun kybersäästä ja muistutamme, että vielä ehdit ilmoittautumaan Tekoäly uhkamallinnuksen tukena -webinaariin.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus"
       ]
     },
     {
@@ -938,6 +1142,22 @@
       ],
       "tags": [
         "cyber"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 45/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-452026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-11-06",
+      "keywords": "",
+      "summary": "Tällä viikolla etähallittavien automaatiolaitteiden tietoturva on noussut huolenaiheeksi ympäri Eurooppaa. Suomessakin kylmälaitteiden ilkivaltainen hyväksikäyttö on aiheuttanut vahinkoja. Automaatio- ja säätölaitteiden kyberturvallisuuteen on Suomessa panostettu ja suurimmilta vahingoilta vältyttiin. Kyberturvallisuus on tärkeässä roolissa myös kansallisessa riskiarviossa. Taisto-harjoitus antaa ",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus"
       ]
     },
     {
@@ -1020,6 +1240,38 @@
       ]
     },
     {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "IoT- ja OT-ympäristöjen tietoturva alkaa laitteiden suojaamisesta",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/iot-ja-ot-ymparistojen-tietoturva-alkaa-laitteiden-suojaamisesta?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-11-03",
+      "keywords": "",
+      "summary": "Lokakuussa 2026 Euroopassa nähtiin laajoja kyberhyökkäyksiä kauppojen kylmäjärjestelmiin. Hyökkääjät pääsivät käsiksi etäohjattaviin laitteisiin ja muuttivat niiden lämpötila- ja sulatusasetuksia. Seurauksena oli elintarvikkeiden pilaantumisia ja merkittäviä taloudellisia vahinkoja. Marraskuun alussa vastaavia hyökkäyksiä raportoitiin jälleen useissa Euroopan maissa, myös Virossa. Vastaavanlaisia ",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberhyökkäy"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 44/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-442026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-10-30",
+      "keywords": "",
+      "summary": "Viikon nostoissa varoitamme videopuheluista, joissa rikolliset esiintyvät poliiseina ja pankkien edustajina. Organisaatioita muistutamme Brotli- ja Node.js-haavoittuvuuksien riskeistä. Viikkoon mahtui myös hyviä uutisia: Tekstiviestien uusi Roskaposti-merkintä vaikeuttaa huijauksia.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus"
+      ]
+    },
+    {
       "court": "Julkaisu",
       "source": "Osuva (Vaasan yliopisto)",
       "title": "Doping ei poista tietosuojaa – urheilijan henkilötietojen julkaiseminen ratkaisussa C-474/24",
@@ -1037,6 +1289,55 @@
       ]
     },
     {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Connect4Cyber kokosi ennätysyleisön Helsinkiin: yhteistyö avaa ovia EU-rahoitukseen",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/connect4cyber-kokosi-ennatysyleison-helsinkiin-yhteistyo-avaa-ovia-eu-rahoitukseen?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-10-27",
+      "keywords": "",
+      "summary": "Menestyksekkään EU-hankkeen resepti on yksinkertainen: ihmiset, ideat ja yhteistyö. Tämä ajatus oli keskeinen viesti Connect4Cyber-tapahtumassa, joka kokosi kyberturvallisuusalan toimijoita eri puolilta Eurooppaa Helsinkiin syyskuun lopulla. Ennätyksellisen kiinnostuksen herättänyt tapahtuma tarjosi osallistujille tietoa rahoitusmahdollisuuksista, käytännön kokemuksia onnistuneista hankkeista sekä",
+      "score": 16,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus",
+        "cyber"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 43/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-432026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-10-23",
+      "keywords": "",
+      "summary": "Tällä viikolla kerromme laajasti vaikuttaneista PHP:n haavoittuvuuksista sekä teletoiminnan häiriötilanteiden ilmoittamista koskevan määräyksen uudistuksesta ja vuonna 2027 voimaan tulevista muutoksista. Lisäksi nostamme esiin suomalaisnuorten menestyksen eettisen hakkeroinnin Euroopan mestaruuskilpailuissa sekä kerromme opettajille suunnatuista maksuttomista kyberturvallisuuden oppimateriaaleista",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 42/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-422026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-10-16",
+      "keywords": "",
+      "summary": "Tällä viikolla muistutamme Microsoft 365-tilien tietomurroista, joiden määrä on yhä kasvussa. Lisäksi kerromme majoitusvarausten tiedoilla tehtävistä huijauksista sekä nostamme esiin tekoälymurroksen vaikutuksia kyberturvallisuuteen. Lopuksi kerromme syyskuun kybersäästä ja kyberturvallisuushakujen kohdennetuista hakuinfoista.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus"
+      ]
+    },
+    {
       "court": "ENISA",
       "source": "ENISA, uutiset",
       "title": "Sweden sweeps the winning title of the European Cybersecurity Challenge",
@@ -1050,6 +1351,22 @@
       ],
       "tags": [
         "cyber"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Cisco Secure Email Gateway -tuotteessa kriittinen hyväksikäytetty haavoittuvuus",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/cisco-secure-email-gateway-tuotteessa-kriittinen-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-10-14",
+      "keywords": "",
+      "summary": "Cisco Secure Email Gatewayn -tuotteessa on kriittinen hyväksikäytetty haavoittuvuus, jonka avulla hyökkääjä voi suorittaa komentoja laitteen käyttöjärjestelmässä pääkäyttäjän oikeuksilla.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "haavoittuvuus"
       ]
     },
     {
@@ -1086,6 +1403,40 @@
       ]
     },
     {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Ivanti Connect Secure -tuotteissa hyväksikäytetty haavoittuvuus",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/ivanti-connect-secure-tuotteissa-hyvaksikaytetty-haavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-10-13",
+      "keywords": "",
+      "summary": "Ivanti on julkaissut haavoittuvuuspäivityksen Ivanti Connect Secure -tuotteen haavoittuvuuteen CVE-2026-104935. Haavoittuvuutta  käytetään aktiivisesti hyväksi. Organisaatioiden tulee päivittää tuote viimeistään nyt ja tarkastaa, ettei hyväksikäyttöä ole tapahtunut.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "haavoittuvuus"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 41/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-412026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-10-09",
+      "keywords": "",
+      "summary": "Jatkuvasti lisääntyneet vakavat haavoittuvuudet ovat lisänneet tietomurtojen riskiä tänä vuonna merkittävästi. Sekä verkon reunalaitteisiin että yleisesti käytettyihin palveluihin kohdistuu tällä hetkellä runsaasti huomiota sekä hyökkääjien että puolustajien puolelta. Uudet korjaavat päivitykset on nyt syytä asentaa välittömästi sen sijaan, että odotetaan kuukausittaista huoltosykliä.",
+      "score": 28,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "tärkeä",
+        "kyberturvallisuus",
+        "tietomurto"
+      ]
+    },
+    {
       "court": "Julkaisu",
       "source": "eRepo (Itä-Suomen yliopisto)",
       "title": "Ysityinen elinkeinonharjoittaja velkajärjestelyssä",
@@ -1099,6 +1450,54 @@
       ],
       "tags": [
         "DSA"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Atlassian-tuotteissa kriittinen hyväksikäytetty tiedostojenlukuhaavoittuvuus",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/atlassian-tuotteissa-kriittinen-hyvaksikaytetty-tiedostojenlukuhaavoittuvuus?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-10-08",
+      "keywords": "",
+      "summary": "Atlanssian-tuotteissa on kriittinen hyväksikäytetty haavoittuvuus, jonka avulla hyökkääjä voi lukea Atlassian-sovelluksen hakemistossa sijaitsevia tiedostoja ilman tunnistautumista.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "haavoittuvuus"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 40/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-402026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-10-02",
+      "keywords": "",
+      "summary": "Kyberturvallisuuskeskus julkaisi vakavan varoituksen tietomurroista, johon hyödynnetään haavoittuvia verkon reunalaitteita. Ohjelmistohaavoittuvuudet ja niiden hyväksikäytöt ovat olleet keskeisiä turvallisuusteemoja jo pitkään. Muistutamme myös nopean päivittämisen sekä murtojälkien selvittämisen tärkeydestä. Lisäksi kerromme kuulumisia eri kyberharjoituksista.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Citrix NetScaler -haavoittuvuuksia hyväksikäytetty Suomessa",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/citrix-netscaler-haavoittuvuuksia-hyvaksikaytetty-suomessa?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-10-01",
+      "keywords": "",
+      "summary": "Kyberturvallisuuskeskus on julkaissut varoituksen Citrix NetScaler ADC- ja Gateway-tuotteiden useista kriittisistä haavoittuvuuksista, joiden aktiivista hyväksikäyttöä on havaittu myös Suomessa. Haavoittuvuudet voivat mahdollistaa esimerkiksi etäkoodin suorittamisen ilman tunnistautumista, palvelunestohyökkäykset sekä muun haitallisen toiminnan järjestelmissä. Organisaatioita suositellaan päivittä",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus"
       ]
     },
     {
@@ -1118,6 +1517,23 @@
       ]
     },
     {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 39/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-392026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-09-25",
+      "keywords": "",
+      "summary": "Tällä viikolla kerromme pankkien torjumista huijausyrityksistä ja muistutamme miten suojautua yhä kehittyvämmiltä petoksilta. Lisäksi käsittelemme organisaatioiden kyberturvallisuuden perusasioita, kuten päivitysten merkitystä ja lokitietojen keräämistä, sekä esittelemme uuden uhkamallinnuksen materiaalipaketin. Lopuksi tutustumme ajankohtaisiin huijauksiin ja haavoittuvuustiedotteisiin.",
+      "score": 16,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus",
+        "haavoittuvuus"
+      ]
+    },
+    {
       "court": "ENISA",
       "source": "ENISA, uutiset",
       "title": "Exploring the evolution of the cyber threat landscape: How dependencies weaken our digital resilience",
@@ -1131,6 +1547,41 @@
       ],
       "tags": [
         "cyber"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 38/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-382026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-09-18",
+      "keywords": "",
+      "summary": "Tällä viikolla kerromme toimitusjohtajahuijauksista sekä toivotamme teidät tervetulleiksi GovCyber Finland 2026 -seminaariin. Lisäksi käsittelemme ClickFix-haittaohjelmailmiötä sekä Digi- ja väestötietoviraston vuoden 2026 Digiturvabarometria. Lopuksi tutustumme ajankohtaisiin huijauksiin ja viikolla julkaistuihin haavoittuvuustiedotteisiin.",
+      "score": 19,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus",
+        "haavoittuvuus",
+        "cyber"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 37/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-372026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-09-11",
+      "keywords": "",
+      "summary": "Kyberkestävyyssäädös parantaa verkkolaitteiden käyttäjän asemaa ja helpottaa verkkolaitteiden turvallista ylläpitoa. Uuden säädöksen myötä valmistajalla on vastuu seurata ja tiedottaa laitteiden haavoittuvuudesta. Verkon reunalaitteiden ylläpitoon ja hallintaan uudistus on tervetullut parannus. Elokuun kybersää kertoo sateisesta kybermaisemasta.",
+      "score": 16,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus",
+        "kyberkestävyy"
       ]
     },
     {
@@ -1182,6 +1633,22 @@
       ]
     },
     {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Elokuun Kybersää 2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/elokuun-kybersaa-2026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-09-10",
+      "keywords": "",
+      "summary": "Elokuun kybersää jatkui sateisena ja kesälomien jälkeen tapausmäärät kasvoivat. Tapauksissa nähtiin tietojenkalastelua ja verkkopalvelujen murtoja.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "tietojenkalastelu"
+      ]
+    },
+    {
       "court": "Hovioikeus",
       "source": "Hovioikeuksien ratkaisut",
       "title": "HelHO:2026:8",
@@ -1195,6 +1662,56 @@
       ],
       "tags": [
         "tietosuoja"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus - 36/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-362026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-09-04",
+      "keywords": "",
+      "summary": "Microsoft 365 -tilimurtojen määrä kasvoi jälleen elokuussa. Viikkokatsauksessa käsitellään myös KHO:n uusia evästelinjauksia, julkaistua CSIRT-ajankohtaiswebinaaria sekä avautunutta rahoitushakua kyberturvallisuusratkaisujen kehittämiseen.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 35/2026",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-352026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-08-28",
+      "keywords": "",
+      "summary": "Tämän viikon viikkokatsauksessa esiin nousseita aiheita ovat muun muassa WordPress-sivustojen murrot, joissa haavoittuvuuksia hyödynnetään haitallisen sisällön levittämiseen. Lisäksi katsauksessa käsitellään Signal-tukena esiintyvää tietojenkalastelua, tekoälyn käyttöön liittyviä uusia avoimuusvelvoitteita sekä kyberkestävyyssäädöksen mukaisia ilmoitusvelvoitteita.",
+      "score": 19,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberturvallisuus",
+        "kyberkestävyy",
+        "tietojenkalastelu"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Valmistaja - varaudu ennalta kyberkestävyyssäädöksen mukaiseen haavoittuvuuksien ja poikkeamien ilmoittamiseen",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/valmistaja-varaudu-ennalta-kyberkestavyyssaadoksen-mukaiseen-haavoittuvuuksien-ja-poikkeamien-ilmoittamiseen?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-08-26",
+      "keywords": "",
+      "summary": "Ennen CRA:n ilmoitusvelvollisuuden soveltamista organisaatioiden on tärkeää valmistautua sisäisesti ilmoituksen jättämiseen. Ilmoittamisen määräajat ovat lyhyitä, joten vastuut ja toimintatavat kannattaa sopia ennen kuin ensimmäinen ilmoitettava tapaus tulee vastaan. Olemme koonneet valmistajille listan tarkistettavista asioista ja linkit keskeisiin ohjeisiin.",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "kyberkestävyy"
       ]
     }
   ]

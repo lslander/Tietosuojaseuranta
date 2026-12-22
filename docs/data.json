@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T12:58:57",
+  "generated": "2026-12-22T12:40:23",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 10,
+      "fetched": 11,
       "error": ""
     },
     {
@@ -200,14 +200,14 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-07"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-08"
     },
     {
       "id": "utupub",
       "name": "UTUPub (Turun yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 6,
+      "fetched": 9,
       "error": ""
     },
     {
@@ -215,7 +215,7 @@
       "name": "eRepo (Itä-Suomen yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 25,
+      "fetched": 23,
       "error": ""
     },
     {
@@ -239,7 +239,7 @@
       "name": "Osuva (Vaasan yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 29,
+      "fetched": 28,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 84,
+      "fetched": 82,
       "error": ""
     },
     {
@@ -262,9 +262,9 @@
       "id": "asianajajat",
       "name": "Suomen Asianajajaliitto",
       "court": "Asianajajaliitto",
-      "ok": false,
-      "fetched": 0,
-      "error": "HTTPSConnectionPool(host='asianajajat.fi', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='asianajajat.fi', port=443): Failed to establish a new c"
+      "ok": true,
+      "fetched": 10,
+      "error": ""
     },
     {
       "id": "kyberturva",
@@ -293,11 +293,46 @@
   ],
   "items": [
     {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Euroopan tietosuojaneuvosto selventää rikoksia koskevien henkilötietojen käsittelyä",
+      "url": "https://www.edilex.fi/uutiset/104826",
+      "date": "2026-12-22",
+      "keywords": "",
+      "summary": "",
+      "score": 26,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "tietosuoja",
+        "henkilötiet"
+      ]
+    },
+    {
+      "court": "Kyberturvallisuuskeskus",
+      "source": "Kyberturvallisuuskeskus",
+      "title": "Traficomin Kyberturvallisuuskeskuksen nimissä huijauspuheluja",
+      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/traficomin-kyberturvallisuuskeskuksen-nimissa-huijauspuheluja-0?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+      "date": "2026-12-22",
+      "keywords": "",
+      "summary": "Traficomin tietoon on tullut huijauspuheluita, joissa soittajat ovat esiintyneet Kyberturvallisuuskeskuksen asiantuntijoina ja pyytäneet pankkitunnuksia sekä maksukorttien tietoja. Traficomin Kyberturvallisuuskeskus muistuttaa, ettei se koskaan kysy henkilötietojasi tai pankkitunnuksiasi.",
+      "score": 16,
+      "topics": [
+        "Tietosuoja",
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "henkilötiet",
+        "kyberturvallisuus"
+      ]
+    },
+    {
       "court": "EDPS",
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
       "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -314,7 +349,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "Data Protection Day 2027 - Protecting the vulnerable",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -329,9 +364,23 @@
     {
       "court": "EDPS",
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "EDPS publishes Opinion on proposed recast of the Frontex Regulation",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation",
+      "date": "2026-12-22",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "New TechDispatch Talks on secured multi-party computation is out!",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -345,7 +394,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS releases guidance on derogations to transfer personal data outside the EU",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -362,7 +411,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "Latest episode of Newsletter Digest is out",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -372,17 +421,35 @@
       ]
     },
     {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "International Organisations Workshop 2026: Supervisor's blog post",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post",
+      "court": "IAPP",
+      "source": "IAPP",
+      "title": "Thought for the week: What comes next? Six questions every CEO should be asking in response to AI-assisted cyberattacks",
+      "url": "https://iapp.org/news/a/thought-for-the-week-what-comes-next-six-questions-every-ceo-should-be-asking-in-response-to-ai-assisted-cyberattacks",
       "date": "2026-12-21",
       "keywords": "",
       "summary": "",
-      "score": 23,
-      "topics": [],
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
       "tags": [
-        "pvm arvioitu"
+        "cyber"
+      ]
+    },
+    {
+      "court": "IAPP",
+      "source": "IAPP",
+      "title": "CalPrivacy launches recruitment for next executive director",
+      "url": "https://iapp.org/news/a/calprivacy-launches-recruitment-for-next-executive-director",
+      "date": "2026-12-20",
+      "keywords": "",
+      "summary": "",
+      "score": 13,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "privacy"
       ]
     },
     {
@@ -469,6 +536,22 @@
       ],
       "tags": [
         "profilointi"
+      ]
+    },
+    {
+      "court": "IAPP",
+      "source": "IAPP",
+      "title": "Planning for systems to fail: Cyber resiliency in the age of AI",
+      "url": "https://iapp.org/news/a/planning-for-systems-to-fail-cyber-resiliency-in-the-age-of-ai",
+      "date": "2026-12-17",
+      "keywords": "",
+      "summary": "",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "cyber"
       ]
     },
     {
@@ -565,22 +648,6 @@
       ],
       "tags": [
         "DMA"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Eduskunta hyväksyi perustuslain yksityiselämän suojan muuttamista koskevan lakiehdotuksen kiireellisenä",
-      "url": "https://www.edilex.fi/uutiset/104627",
-      "date": "2026-12-15",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "yksityiselämän suoja"
       ]
     },
     {
@@ -816,22 +883,6 @@
       ]
     },
     {
-      "court": "IAPP",
-      "source": "IAPP",
-      "title": "The EU AI Act deadline moved, the record-keeping obligation did not",
-      "url": "https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not",
-      "date": "2026-12-05",
-      "keywords": "",
-      "summary": "",
-      "score": 13,
-      "topics": [
-        "Datasääntely"
-      ],
-      "tags": [
-        "AI Act"
-      ]
-    },
-    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 49/2026",
@@ -863,6 +914,22 @@
       ],
       "tags": [
         "DSA"
+      ]
+    },
+    {
+      "court": "Asianajajaliitto",
+      "source": "Suomen Asianajajaliitto",
+      "title": "Lausunto sähköisen viestinnän tietosuojadirektiivin kansallisia laajennuksia koskevasta arviomuistioluonnoksesta",
+      "url": "https://asianajajat.fi/2026/12/04/lausunto-sahkoisen-viestinnan-tietosuojadirektiivin-kansallisia-laajennuksia-koskevasta-arviomuistioluonnoksesta/",
+      "date": "2026-12-04",
+      "keywords": "",
+      "summary": "Artikkeli  julkaistiin ensimmäisen kerran Suomen Asianajajat .",
+      "score": 13,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "tietosuoja"
       ]
     },
     {
@@ -1589,38 +1656,6 @@
       "source": "Finlex, säädöskokoelma",
       "title": "833/2026, Laki henkilötietojen käsittelystä Rajavartiolaitoksessa annetun lain 50 §:n muuttamisesta",
       "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/833",
-      "date": "2026-09-10",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "henkilötiet"
-      ]
-    },
-    {
-      "court": "Säädöskokoelma",
-      "source": "Finlex, säädöskokoelma",
-      "title": "831/2026, Laki henkilötietojen käsittelystä Tullissa annetun lain 35 §:n muuttamisesta",
-      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/831",
-      "date": "2026-09-10",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "henkilötiet"
-      ]
-    },
-    {
-      "court": "Säädöskokoelma",
-      "source": "Finlex, säädöskokoelma",
-      "title": "830/2026, Laki henkilötietojen käsittelystä poliisitoimessa annetun lain 41 §:n muuttamisesta",
-      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/830",
       "date": "2026-09-10",
       "keywords": "",
       "summary": "",

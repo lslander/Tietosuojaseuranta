@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T12:16:47",
+  "generated": "2026-12-24T12:24:10",
   "window_days": 120,
   "sources": [
     {
@@ -183,7 +183,7 @@
       "name": "Helda (Helsingin yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 8,
+      "fetched": 7,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-09"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-10"
     },
     {
       "id": "utupub",
@@ -239,7 +239,7 @@
       "name": "Osuva (Vaasan yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 27,
+      "fetched": 28,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 83,
+      "fetched": 81,
       "error": ""
     },
     {
@@ -287,11 +287,104 @@
       "name": "ENISA, julkaisut",
       "court": "ENISA",
       "ok": true,
-      "fetched": 3,
+      "fetched": 11,
       "error": ""
     }
   ],
   "items": [
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
+      "date": "2026-12-24",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project",
+      "date": "2026-12-24",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "EDPS publishes Opinion on proposed recast of the Frontex Regulation",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation",
+      "date": "2026-12-24",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "New TechDispatch Talks on secured multi-party computation is out!",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out",
+      "date": "2026-12-24",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [],
+      "tags": [
+        "pvm arvioitu"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "EDPS releases guidance on derogations to transfer personal data outside the EU",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu",
+      "date": "2026-12-24",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "personal data"
+      ]
+    },
+    {
+      "court": "EDPS",
+      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
+      "title": "Data Protection Day 2027 - Protecting the vulnerable",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
+      "date": "2026-12-24",
+      "keywords": "",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "pvm arvioitu",
+        "data protection"
+      ]
+    },
     {
       "court": "Säädöskokoelma",
       "source": "Finlex, säädöskokoelma",
@@ -338,99 +431,6 @@
       ],
       "tags": [
         "kyberturvallisuus"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
-      "date": "2026-12-23",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "data protection"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project",
-      "date": "2026-12-23",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "EDPS publishes Opinion on proposed recast of the Frontex Regulation",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation",
-      "date": "2026-12-23",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "New TechDispatch Talks on secured multi-party computation is out!",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out",
-      "date": "2026-12-23",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [],
-      "tags": [
-        "pvm arvioitu"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "EDPS releases guidance on derogations to transfer personal data outside the EU",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu",
-      "date": "2026-12-23",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "personal data"
-      ]
-    },
-    {
-      "court": "EDPS",
-      "source": "Euroopan tietosuojavaltuutettu (EDPS)",
-      "title": "Data Protection Day 2027 - Protecting the vulnerable",
-      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
-      "date": "2026-12-23",
-      "keywords": "",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "pvm arvioitu",
-        "data protection"
       ]
     },
     {
@@ -883,6 +883,22 @@
       ]
     },
     {
+      "court": "ENISA",
+      "source": "ENISA, julkaisut",
+      "title": "Firewall - Cybersecurity Market Analysis",
+      "url": "https://www.enisa.europa.eu/publications/firewall-cybersecurity-market-analysis",
+      "date": "2026-12-10",
+      "keywords": "",
+      "summary": "",
+      "score": 13,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "cyber"
+      ]
+    },
+    {
       "court": "IAPP",
       "source": "IAPP",
       "title": "Israel's Amendment 15: Completing the GDPR-aligned privacy reform",
@@ -995,6 +1011,22 @@
       ],
       "tags": [
         "DSA"
+      ]
+    },
+    {
+      "court": "Julkaisu",
+      "source": "Osuva (Vaasan yliopisto)",
+      "title": "Alaikäisten hyvinvointi EU:n digipalvelusäädöksessä : Verkkoalustojen velvollisuudet alaikäisten hyvinvoinnin suojaamiseksi",
+      "url": "https://osuva.uwasa.fi/handle/11111/21711",
+      "date": "2026-12-04",
+      "keywords": "lainsäädäntö, alaikäiset, hyvinvointi, oikeudellinen sääntely, riskit, nuoret, kansainväliset sopimukset, oikeudet, perusoikeudet, lapset (ikäryhmät), fi=Julkisoikeus|en=Public Law|, fi=Hallintotieteiden kandidaattiohjelma|en=Bachelor Programme in Administrative Sciences|",
+      "summary": "Alaikäiset käyttävät nykyään erilaisia verkkoalustoja, jotka tarjoavat mahdollisuuksia muun muassa yhteydenpitoon, tiedonsaantiin ja osallistumiseen. Verkkoalustojen käyttöön liittyy kuitenkin myös riskejä, jotka voivat vaikuttaa kielteisesti alaikäisten hyvinvointiin ja kehitykseen. Euroopan unionin digipalvelusäädös (EU) 2022/2065 sisältää useita verkkoalustoille asetettuja velvollisuuksia, joid",
+      "score": 13,
+      "topics": [
+        "Datasääntely"
+      ],
+      "tags": [
+        "digipalvelusäädös"
       ]
     },
     {

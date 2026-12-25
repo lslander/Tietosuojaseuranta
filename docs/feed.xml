@@ -4,12 +4,12 @@
 <link>https://lslander.github.io/Tietosuojaseuranta/</link>
 <description>Tietosuoja, teknologia ja datasääntely</description>
 <language>fi</language>
-<lastBuildDate>Thu, 24 Dec 2026 12:24:10 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 12:10:13 +0000</lastBuildDate>
 <item>
 <title>EDPS: News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more</title>
 <link>https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users</link>
 <guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users</guid>
-<pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
 <description></description>
 <category>Tietosuoja</category>
 </item>
@@ -17,28 +17,28 @@
 <title>EDPS: EDPS publishes Exit Report on its first AI regulatory sandbox pilot project</title>
 <link>https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project</link>
 <guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project</guid>
-<pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
 <description></description>
 </item>
 <item>
 <title>EDPS: EDPS publishes Opinion on proposed recast of the Frontex Regulation</title>
 <link>https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation</link>
 <guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation</guid>
-<pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
 <description></description>
 </item>
 <item>
 <title>EDPS: New TechDispatch Talks on secured multi-party computation is out!</title>
 <link>https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out</link>
 <guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out</guid>
-<pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
 <description></description>
 </item>
 <item>
 <title>EDPS: EDPS releases guidance on derogations to transfer personal data outside the EU</title>
 <link>https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu</link>
 <guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu</guid>
-<pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
 <description></description>
 <category>Tietosuoja</category>
 </item>
@@ -46,7 +46,7 @@
 <title>EDPS: Data Protection Day 2027 - Protecting the vulnerable</title>
 <link>https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0</link>
 <guid isPermaLink="true">https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0</guid>
-<pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
 <description></description>
 <category>Tietosuoja</category>
 </item>
@@ -382,6 +382,15 @@
 <category>Kyberturvallisuus</category>
 </item>
 <item>
+<title>Julkaisu: Datasäädös osana EU:n digi- ja datasääntelykokonaisuutta: datan jakamisvelvoite yritysten välillä</title>
+<link>https://erepo.uef.fi/handle/123456789/40548</link>
+<guid isPermaLink="true">https://erepo.uef.fi/handle/123456789/40548</guid>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+<description>oikeustiede, lainoppi, datasäädös, datan jakaminen, data, EU-oikeus, digisääntely, datasääntely, oikeustiede, law, data, lainsäädäntö, tietosuoja, EU-oikeus, yritykset, data, legislation, data protection, EU law, enterprises, data, lagstiftning, dataskydd, EU-rätt, företag</description>
+<category>Tietosuoja</category>
+<category>Datasääntely</category>
+</item>
+<item>
 <title>Kyberturvallisuuskeskus: Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus</title>
 <link>https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/shibboleth-opensaml-kirjastossa-kriittinen-tunnistautumisen-ohittava-haavoittuvuus?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</link>
 <guid isPermaLink="true">https://www.kyberturvallisuuskeskus.fi/fi/haavoittuvuudet/shibboleth-opensaml-kirjastossa-kriittinen-tunnistautumisen-ohittava-haavoittuvuus?mtm_campaign=rss&amp;mtm_source=rss&amp;mtm_medium=rss</guid>
@@ -636,13 +645,5 @@
 <pubDate>Fri, 09 Oct 2026 09:00:00 +0000</pubDate>
 <description>Jatkuvasti lisääntyneet vakavat haavoittuvuudet ovat lisänneet tietomurtojen riskiä tänä vuonna merkittävästi. Sekä verkon reunalaitteisiin että yleisesti käytettyihin palveluihin kohdistuu tällä hetkellä runsaasti huomiota sekä hyökkääjien että puolustajien puolelta. Uudet korjaavat päivitykset on nyt syytä asentaa välittömästi sen sijaan, että odotetaan kuukausittaista huoltosykliä.</description>
 <category>Kyberturvallisuus</category>
-</item>
-<item>
-<title>Julkaisu: Ysityinen elinkeinonharjoittaja velkajärjestelyssä</title>
-<link>https://erepo.uef.fi/handle/123456789/39648</link>
-<guid isPermaLink="true">https://erepo.uef.fi/handle/123456789/39648</guid>
-<pubDate>Fri, 09 Oct 2026 09:00:00 +0000</pubDate>
-<description>velkajärjestely, maksukyvytön, maksuvara, rikos- ja prosessioikeus, criminal law and juridicial procedure, velkajärjestely, elinkeinonharjoittajat, velat, debt adjustment, persons carrying on a trade, liabilities, skuldsanering, näringsidkare, skulder</description>
-<category>Datasääntely</category>
 </item>
 </channel></rss>

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T12:24:10",
+  "generated": "2026-12-25T12:10:13",
   "window_days": 120,
   "sources": [
     {
@@ -200,7 +200,7 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-10"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-11"
     },
     {
       "id": "utupub",
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 81,
+      "fetched": 77,
       "error": ""
     },
     {
@@ -297,7 +297,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
       "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -314,7 +314,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -328,7 +328,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS publishes Opinion on proposed recast of the Frontex Regulation",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -342,7 +342,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "New TechDispatch Talks on secured multi-party computation is out!",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -356,7 +356,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS releases guidance on derogations to transfer personal data outside the EU",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -373,7 +373,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "Data Protection Day 2027 - Protecting the vulnerable",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -1062,6 +1062,25 @@
       ]
     },
     {
+      "court": "Julkaisu",
+      "source": "eRepo (Itä-Suomen yliopisto)",
+      "title": "Datasäädös osana EU:n digi- ja datasääntelykokonaisuutta: datan jakamisvelvoite yritysten välillä",
+      "url": "https://erepo.uef.fi/handle/123456789/40548",
+      "date": "2026-12-01",
+      "keywords": "oikeustiede, lainoppi, datasäädös, datan jakaminen, data, EU-oikeus, digisääntely, datasääntely, oikeustiede, law, data, lainsäädäntö, tietosuoja, EU-oikeus, yritykset, data, legislation, data protection, EU law, enterprises, data, lagstiftning, dataskydd, EU-rätt, företag",
+      "summary": "",
+      "score": 19,
+      "topics": [
+        "Tietosuoja",
+        "Datasääntely"
+      ],
+      "tags": [
+        "tietosuoja",
+        "datasäädös",
+        "data protection"
+      ]
+    },
+    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus",
@@ -1585,22 +1604,6 @@
       ]
     },
     {
-      "court": "Julkaisu",
-      "source": "eRepo (Itä-Suomen yliopisto)",
-      "title": "Ysityinen elinkeinonharjoittaja velkajärjestelyssä",
-      "url": "https://erepo.uef.fi/handle/123456789/39648",
-      "date": "2026-10-09",
-      "keywords": "velkajärjestely, maksukyvytön, maksuvara, rikos- ja prosessioikeus, criminal law and juridicial procedure, velkajärjestely, elinkeinonharjoittajat, velat, debt adjustment, persons carrying on a trade, liabilities, skuldsanering, näringsidkare, skulder",
-      "summary": "",
-      "score": 13,
-      "topics": [
-        "Datasääntely"
-      ],
-      "tags": [
-        "DSA"
-      ]
-    },
-    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Atlassian-tuotteissa kriittinen hyväksikäytetty tiedostojenlukuhaavoittuvuus",
@@ -1796,22 +1799,6 @@
         "kyberturvallisuus",
         "kyberkestävyy",
         "tietojenkalastelu"
-      ]
-    },
-    {
-      "court": "Kyberturvallisuuskeskus",
-      "source": "Kyberturvallisuuskeskus",
-      "title": "Valmistaja - varaudu ennalta kyberkestävyyssäädöksen mukaiseen haavoittuvuuksien ja poikkeamien ilmoittamiseen",
-      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/valmistaja-varaudu-ennalta-kyberkestavyyssaadoksen-mukaiseen-haavoittuvuuksien-ja-poikkeamien-ilmoittamiseen?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
-      "date": "2026-08-26",
-      "keywords": "",
-      "summary": "Ennen CRA:n ilmoitusvelvollisuuden soveltamista organisaatioiden on tärkeää valmistautua sisäisesti ilmoituksen jättämiseen. Ilmoittamisen määräajat ovat lyhyitä, joten vastuut ja toimintatavat kannattaa sopia ennen kuin ensimmäinen ilmoitettava tapaus tulee vastaan. Olemme koonneet valmistajille listan tarkistettavista asioista ja linkit keskeisiin ohjeisiin.",
-      "score": 13,
-      "topics": [
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "kyberkestävyy"
       ]
     }
   ]

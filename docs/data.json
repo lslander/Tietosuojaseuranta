@@ -1,77 +1,77 @@
 {
-  "generated": "2026-12-25T12:10:13",
+  "generated": "2026-12-28T14:15:24",
   "window_days": 120,
   "sources": [
     {
       "id": "kko-ratkaisut",
       "name": "Korkeimman oikeuden ennakkopäätökset",
       "court": "KKO",
-      "ok": true,
-      "fetched": 15,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
     },
     {
       "id": "kho-ratkaisut",
       "name": "Korkeimman hallinto-oikeuden ennakkopäätökset",
       "court": "KHO",
-      "ok": true,
-      "fetched": 30,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "HTTPSConnectionPool(host='www.tuomioistuimet.fi', port=443): Max retries exceeded with url: /tuomioistuinten-ratkaisut/korkeimman-hallinto-oikeuden-ennakkopaatokset/ (Caused by ReadTimeoutError(\"HTTPS"
     },
     {
       "id": "tuomioistuimet",
       "name": "Tuomioistuinlaitos",
       "court": "Tuomioistuimet",
       "ok": true,
-      "fetched": 30,
+      "fetched": 0,
       "error": ""
     },
     {
       "id": "hao-ratkaisut",
       "name": "Hallinto-oikeuksien ratkaisut",
       "court": "Hallinto-oikeus",
-      "ok": true,
-      "fetched": 100,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
     },
     {
       "id": "hovi-ratkaisut",
       "name": "Hovioikeuksien ratkaisut",
       "court": "Hovioikeus",
-      "ok": true,
-      "fetched": 100,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "HTTPSConnectionPool(host='www.tuomioistuimet.fi', port=443): Max retries exceeded with url: /tuomioistuinten-ratkaisut/hovioikeuksien-ratkaisut/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='"
     },
     {
       "id": "mao-ratkaisut",
       "name": "Markkinaoikeuden ratkaisut",
       "court": "MAO",
-      "ok": true,
-      "fetched": 30,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
     },
     {
       "id": "tt-ratkaisut",
       "name": "Työtuomioistuimen ratkaisut",
       "court": "TT",
-      "ok": true,
-      "fetched": 15,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
     },
     {
       "id": "vako-ratkaisut",
       "name": "Vakuutusoikeuden ratkaisut",
       "court": "VakO",
-      "ok": true,
-      "fetched": 15,
-      "error": ""
+      "ok": false,
+      "fetched": 0,
+      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
     },
     {
       "id": "eu-courts",
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 11,
+      "fetched": 8,
       "error": ""
     },
     {
@@ -144,7 +144,7 @@
       "court": "TSV",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not Found for url: https://www.tietosuoja.fi:443/etusivu/-/asset_publisher/GcYqYm2ssJIz/rss"
+      "error": "HTTPSConnectionPool(host='www.tietosuoja.fi', port=443): Max retries exceeded with url: /etusivu/-/asset_publisher/GcYqYm2ssJIz/rss (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.tietosuoj"
     },
     {
       "id": "traficom",
@@ -200,7 +200,7 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-11"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-14"
     },
     {
       "id": "utupub",
@@ -215,7 +215,7 @@
       "name": "eRepo (Itä-Suomen yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 24,
+      "fetched": 23,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 77,
+      "fetched": 68,
       "error": ""
     },
     {
@@ -293,11 +293,30 @@
   ],
   "items": [
     {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Apulaistietosuojavaltuutettu muistuttaa: Organisaatioiden on rajattava henkilötietojen säilytysaikoja riskien pienentämiseksi Viime viikkoina useat organisaatiot ovat joutuneet tietovuotojen kohteeksi",
+      "url": "https://www.edilex.fi/uutiset/104861",
+      "date": "2026-12-28",
+      "keywords": "",
+      "summary": "",
+      "score": 41,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "tärkeä",
+        "tietosuoja",
+        "henkilötiet",
+        "tietosuojavaltuutet"
+      ]
+    },
+    {
       "court": "EDPS",
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
       "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -314,7 +333,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project",
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -328,7 +347,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS publishes Opinion on proposed recast of the Frontex Regulation",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation",
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -342,7 +361,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "New TechDispatch Talks on secured multi-party computation is out!",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out",
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -356,7 +375,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS releases guidance on derogations to transfer personal data outside the EU",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu",
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -373,7 +392,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "Data Protection Day 2027 - Protecting the vulnerable",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -431,23 +450,6 @@
       ],
       "tags": [
         "kyberturvallisuus"
-      ]
-    },
-    {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Euroopan tietosuojaneuvosto selventää rikoksia koskevien henkilötietojen käsittelyä",
-      "url": "https://www.edilex.fi/uutiset/104826",
-      "date": "2026-12-22",
-      "keywords": "",
-      "summary": "",
-      "score": 26,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja",
-        "henkilötiet"
       ]
     },
     {
@@ -1014,22 +1016,6 @@
       ]
     },
     {
-      "court": "Julkaisu",
-      "source": "Osuva (Vaasan yliopisto)",
-      "title": "Alaikäisten hyvinvointi EU:n digipalvelusäädöksessä : Verkkoalustojen velvollisuudet alaikäisten hyvinvoinnin suojaamiseksi",
-      "url": "https://osuva.uwasa.fi/handle/11111/21711",
-      "date": "2026-12-04",
-      "keywords": "lainsäädäntö, alaikäiset, hyvinvointi, oikeudellinen sääntely, riskit, nuoret, kansainväliset sopimukset, oikeudet, perusoikeudet, lapset (ikäryhmät), fi=Julkisoikeus|en=Public Law|, fi=Hallintotieteiden kandidaattiohjelma|en=Bachelor Programme in Administrative Sciences|",
-      "summary": "Alaikäiset käyttävät nykyään erilaisia verkkoalustoja, jotka tarjoavat mahdollisuuksia muun muassa yhteydenpitoon, tiedonsaantiin ja osallistumiseen. Verkkoalustojen käyttöön liittyy kuitenkin myös riskejä, jotka voivat vaikuttaa kielteisesti alaikäisten hyvinvointiin ja kehitykseen. Euroopan unionin digipalvelusäädös (EU) 2022/2065 sisältää useita verkkoalustoille asetettuja velvollisuuksia, joid",
-      "score": 13,
-      "topics": [
-        "Datasääntely"
-      ],
-      "tags": [
-        "digipalvelusäädös"
-      ]
-    },
-    {
       "court": "Asianajajaliitto",
       "source": "Suomen Asianajajaliitto",
       "title": "Lausunto sähköisen viestinnän tietosuojadirektiivin kansallisia laajennuksia koskevasta arviomuistioluonnoksesta",
@@ -1393,20 +1379,6 @@
       ]
     },
     {
-      "court": "KHO",
-      "source": "Korkeimman hallinto-oikeuden ennakkopäätökset",
-      "title": "KHO:2026:87",
-      "url": "https://www.kho.fi/paatokset/kho202687/",
-      "date": "2026-11-04",
-      "keywords": "Asiakirjajulkisuus – Automaattinen päätöksentekomenettely – Kansalaisuushakemusten käsittelysäännöt – Tekniset ja taktiset menetelmät – Ulkomaalaista koskevan selvityksen luotettavuuden vaarantuminen",
-      "summary": "",
-      "score": 33,
-      "topics": [],
-      "tags": [
-        "automaattinen päätöksenteko"
-      ]
-    },
-    {
       "court": "ENISA",
       "source": "ENISA, uutiset",
       "title": "Joint statement on cyber incidents in refrigeration systems across the EU",
@@ -1752,22 +1724,6 @@
       ]
     },
     {
-      "court": "Hovioikeus",
-      "source": "Hovioikeuksien ratkaisut",
-      "title": "HelHO:2026:8",
-      "url": "https://www.tuomioistuimet.fi/ratkaisut/helho20268/",
-      "date": "2026-09-07",
-      "keywords": "Oikeudenkäynnin julkisuus – Tietopyyntö, Tietosuoja, Väliintulo",
-      "summary": "",
-      "score": 23,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja"
-      ]
-    },
-    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Kyberturvallisuuskeskuksen viikkokatsaus - 36/2026",
@@ -1781,24 +1737,6 @@
       ],
       "tags": [
         "kyberturvallisuus"
-      ]
-    },
-    {
-      "court": "Kyberturvallisuuskeskus",
-      "source": "Kyberturvallisuuskeskus",
-      "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 35/2026",
-      "url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/kyberturvallisuuskeskuksen-viikkokatsaus-352026?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
-      "date": "2026-08-28",
-      "keywords": "",
-      "summary": "Tämän viikon viikkokatsauksessa esiin nousseita aiheita ovat muun muassa WordPress-sivustojen murrot, joissa haavoittuvuuksia hyödynnetään haitallisen sisällön levittämiseen. Lisäksi katsauksessa käsitellään Signal-tukena esiintyvää tietojenkalastelua, tekoälyn käyttöön liittyviä uusia avoimuusvelvoitteita sekä kyberkestävyyssäädöksen mukaisia ilmoitusvelvoitteita.",
-      "score": 19,
-      "topics": [
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "kyberturvallisuus",
-        "kyberkestävyy",
-        "tietojenkalastelu"
       ]
     }
   ]

@@ -1,77 +1,77 @@
 {
-  "generated": "2026-12-28T14:15:24",
+  "generated": "2026-12-29T13:29:45",
   "window_days": 120,
   "sources": [
     {
       "id": "kko-ratkaisut",
       "name": "Korkeimman oikeuden ennakkopäätökset",
       "court": "KKO",
-      "ok": false,
-      "fetched": 0,
-      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
+      "ok": true,
+      "fetched": 15,
+      "error": ""
     },
     {
       "id": "kho-ratkaisut",
       "name": "Korkeimman hallinto-oikeuden ennakkopäätökset",
       "court": "KHO",
-      "ok": false,
-      "fetched": 0,
-      "error": "HTTPSConnectionPool(host='www.tuomioistuimet.fi', port=443): Max retries exceeded with url: /tuomioistuinten-ratkaisut/korkeimman-hallinto-oikeuden-ennakkopaatokset/ (Caused by ReadTimeoutError(\"HTTPS"
+      "ok": true,
+      "fetched": 30,
+      "error": ""
     },
     {
       "id": "tuomioistuimet",
       "name": "Tuomioistuinlaitos",
       "court": "Tuomioistuimet",
       "ok": true,
-      "fetched": 0,
+      "fetched": 30,
       "error": ""
     },
     {
       "id": "hao-ratkaisut",
       "name": "Hallinto-oikeuksien ratkaisut",
       "court": "Hallinto-oikeus",
-      "ok": false,
-      "fetched": 0,
-      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
+      "ok": true,
+      "fetched": 100,
+      "error": ""
     },
     {
       "id": "hovi-ratkaisut",
       "name": "Hovioikeuksien ratkaisut",
       "court": "Hovioikeus",
-      "ok": false,
-      "fetched": 0,
-      "error": "HTTPSConnectionPool(host='www.tuomioistuimet.fi', port=443): Max retries exceeded with url: /tuomioistuinten-ratkaisut/hovioikeuksien-ratkaisut/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='"
+      "ok": true,
+      "fetched": 100,
+      "error": ""
     },
     {
       "id": "mao-ratkaisut",
       "name": "Markkinaoikeuden ratkaisut",
       "court": "MAO",
-      "ok": false,
-      "fetched": 0,
-      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
+      "ok": true,
+      "fetched": 30,
+      "error": ""
     },
     {
       "id": "tt-ratkaisut",
       "name": "Työtuomioistuimen ratkaisut",
       "court": "TT",
-      "ok": false,
-      "fetched": 0,
-      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
+      "ok": true,
+      "fetched": 15,
+      "error": ""
     },
     {
       "id": "vako-ratkaisut",
       "name": "Vakuutusoikeuden ratkaisut",
       "court": "VakO",
-      "ok": false,
-      "fetched": 0,
-      "error": "valitsin '.content-lift' ei löytänyt yhtään korttia, sivun rakenne on todennäköisesti muuttunut"
+      "ok": true,
+      "fetched": 15,
+      "error": ""
     },
     {
       "id": "eu-courts",
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 8,
+      "fetched": 11,
       "error": ""
     },
     {
@@ -144,7 +144,7 @@
       "court": "TSV",
       "ok": false,
       "fetched": 0,
-      "error": "HTTPSConnectionPool(host='www.tietosuoja.fi', port=443): Max retries exceeded with url: /etusivu/-/asset_publisher/GcYqYm2ssJIz/rss (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.tietosuoj"
+      "error": "404 Client Error: Not Found for url: https://www.tietosuoja.fi:443/etusivu/-/asset_publisher/GcYqYm2ssJIz/rss"
     },
     {
       "id": "traficom",
@@ -200,7 +200,7 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-14"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-15"
     },
     {
       "id": "utupub",
@@ -215,7 +215,7 @@
       "name": "eRepo (Itä-Suomen yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 23,
+      "fetched": 22,
       "error": ""
     },
     {
@@ -239,7 +239,7 @@
       "name": "Osuva (Vaasan yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 28,
+      "fetched": 29,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 68,
+      "fetched": 70,
       "error": ""
     },
     {
@@ -293,30 +293,11 @@
   ],
   "items": [
     {
-      "court": "Edilex",
-      "source": "Edilex, uutiset",
-      "title": "Apulaistietosuojavaltuutettu muistuttaa: Organisaatioiden on rajattava henkilötietojen säilytysaikoja riskien pienentämiseksi Viime viikkoina useat organisaatiot ovat joutuneet tietovuotojen kohteeksi",
-      "url": "https://www.edilex.fi/uutiset/104861",
-      "date": "2026-12-28",
-      "keywords": "",
-      "summary": "",
-      "score": 41,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tärkeä",
-        "tietosuoja",
-        "henkilötiet",
-        "tietosuojavaltuutet"
-      ]
-    },
-    {
       "court": "EDPS",
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
       "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -333,7 +314,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -347,7 +328,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS publishes Opinion on proposed recast of the Frontex Regulation",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -361,7 +342,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "New TechDispatch Talks on secured multi-party computation is out!",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -375,7 +356,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS releases guidance on derogations to transfer personal data outside the EU",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -392,7 +373,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "Data Protection Day 2027 - Protecting the vulnerable",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -402,6 +383,25 @@
       "tags": [
         "pvm arvioitu",
         "data protection"
+      ]
+    },
+    {
+      "court": "Edilex",
+      "source": "Edilex, uutiset",
+      "title": "Apulaistietosuojavaltuutettu muistuttaa: Organisaatioiden on rajattava henkilötietojen säilytysaikoja riskien pienentämiseksi",
+      "url": "https://www.edilex.fi/uutiset/104861",
+      "date": "2026-12-28",
+      "keywords": "",
+      "summary": "",
+      "score": 41,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "tärkeä",
+        "tietosuoja",
+        "henkilötiet",
+        "tietosuojavaltuutet"
       ]
     },
     {
@@ -1379,6 +1379,20 @@
       ]
     },
     {
+      "court": "KHO",
+      "source": "Korkeimman hallinto-oikeuden ennakkopäätökset",
+      "title": "KHO:2026:87",
+      "url": "https://www.kho.fi/paatokset/kho202687/",
+      "date": "2026-11-04",
+      "keywords": "Asiakirjajulkisuus – Automaattinen päätöksentekomenettely – Kansalaisuushakemusten käsittelysäännöt – Tekniset ja taktiset menetelmät – Ulkomaalaista koskevan selvityksen luotettavuuden vaarantuminen",
+      "summary": "",
+      "score": 33,
+      "topics": [],
+      "tags": [
+        "automaattinen päätöksenteko"
+      ]
+    },
+    {
       "court": "ENISA",
       "source": "ENISA, uutiset",
       "title": "Joint statement on cyber incidents in refrigeration systems across the EU",
@@ -1522,23 +1536,6 @@
       ],
       "tags": [
         "haavoittuvuus"
-      ]
-    },
-    {
-      "court": "Julkaisu",
-      "source": "eRepo (Itä-Suomen yliopisto)",
-      "title": "Tapaustutkimus Google Workspace for Education -järjestelmän käytöstä osana perusopetusta",
-      "url": "https://erepo.uef.fi/handle/123456789/39685",
-      "date": "2026-10-13",
-      "keywords": "informaatio-oikeus, EU:n yleinen tietosuoja-asetus, henkilötietojen käsittely, sisäänrakennettu ja oletusarvoinen tietosuoja, tietosuojaperiaate, oppimisalusta, tieto- ja viestintäjärjestelmä, perusopetus, Euroopan unionin tuomioistuin, eurooppaoikeus, european law, tietosuoja, henkilötiedot, data p",
-      "summary": "",
-      "score": 16,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "tietosuoja",
-        "henkilötiet"
       ]
     },
     {
@@ -1721,6 +1718,22 @@
       ],
       "tags": [
         "tietojenkalastelu"
+      ]
+    },
+    {
+      "court": "Hovioikeus",
+      "source": "Hovioikeuksien ratkaisut",
+      "title": "HelHO:2026:8",
+      "url": "https://www.tuomioistuimet.fi/ratkaisut/helho20268/",
+      "date": "2026-09-07",
+      "keywords": "Oikeudenkäynnin julkisuus – Tietopyyntö, Tietosuoja, Väliintulo",
+      "summary": "",
+      "score": 23,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "tietosuoja"
       ]
     },
     {

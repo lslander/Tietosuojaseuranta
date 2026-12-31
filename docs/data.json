@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T12:48:08",
+  "generated": "2026-12-31T13:03:18",
   "window_days": 120,
   "sources": [
     {
@@ -71,7 +71,7 @@
       "name": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
       "court": "EUT",
       "ok": true,
-      "fetched": 11,
+      "fetched": 8,
       "error": ""
     },
     {
@@ -191,7 +191,7 @@
       "name": "Helda, oikeustieteellinen tiedekunta",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 23,
+      "fetched": 24,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
       "court": "Julkaisu",
       "ok": false,
       "fetched": 0,
-      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-16"
+      "error": "404 Client Error: Not found for url: https://lauda.ulapland.fi/oai/request?verb=ListRecords&metadataPrefix=oai_dc&from=2026-10-17"
     },
     {
       "id": "utupub",
@@ -215,7 +215,7 @@
       "name": "eRepo (Itä-Suomen yliopisto)",
       "court": "Julkaisu",
       "ok": true,
-      "fetched": 22,
+      "fetched": 20,
       "error": ""
     },
     {
@@ -247,7 +247,7 @@
       "name": "Edilex, uutiset",
       "court": "Edilex",
       "ok": true,
-      "fetched": 60,
+      "fetched": 62,
       "error": ""
     },
     {
@@ -293,21 +293,35 @@
   ],
   "items": [
     {
-      "court": "Traficom",
-      "source": "Traficom",
-      "title": "Joulukuussa yli 500 tietomurtoilmoitusta – Traficomin Kyberturvallisuuskeskus kehottaa tehostamaan suojautumista",
-      "url": "https://www.traficom.fi/fi/uutiset/joulukuussa-yli-500-tietomurtoilmoitusta-traficomin-kyberturvallisuuskeskus-kehottaa-tehostamaan-suojautumista",
-      "date": "2026-12-30",
+      "court": "Säädöskokoelma",
+      "source": "Finlex, säädöskokoelma",
+      "title": "1647/2026, Laki henkilötietojen käsittelystä Rikosseuraamuslaitoksessa annetun lain 9 §:n muuttamisesta",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1647",
+      "date": "2026-12-31",
       "keywords": "",
       "summary": "",
-      "score": 38,
+      "score": 33,
       "topics": [
-        "Kyberturvallisuus"
+        "Tietosuoja"
       ],
       "tags": [
-        "tärkeä",
-        "kyberturvallisuus",
-        "tietomurto"
+        "henkilötiet"
+      ]
+    },
+    {
+      "court": "Säädöskokoelma",
+      "source": "Finlex, säädöskokoelma",
+      "title": "1619/2026, Laki henkilötietojen käsittelystä Rajavartiolaitoksessa annetun lain muuttamisesta",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1619",
+      "date": "2026-12-31",
+      "keywords": "",
+      "summary": "",
+      "score": 33,
+      "topics": [
+        "Tietosuoja"
+      ],
+      "tags": [
+        "henkilötiet"
       ]
     },
     {
@@ -315,7 +329,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "News The European Data Protection Supervisor (EDPS) strongly welcomes the proposal’s objectives of protecting children online and preventing regulatory fragmentation in the EU single market. Read more",
       "url": "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edps-supports-eu-kids-act-aims-and-calls-safety-design-all-users",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -332,7 +346,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -346,7 +360,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS publishes Opinion on proposed recast of the Frontex Regulation",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -360,7 +374,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "New TechDispatch Talks on secured multi-party computation is out!",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -374,7 +388,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "EDPS releases guidance on derogations to transfer personal data outside the EU",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -391,7 +405,7 @@
       "source": "Euroopan tietosuojavaltuutettu (EDPS)",
       "title": "Data Protection Day 2027 - Protecting the vulnerable",
       "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "keywords": "",
       "summary": "",
       "score": 23,
@@ -401,6 +415,24 @@
       "tags": [
         "pvm arvioitu",
         "data protection"
+      ]
+    },
+    {
+      "court": "Traficom",
+      "source": "Traficom",
+      "title": "Joulukuussa yli 500 tietomurtoilmoitusta – Traficomin Kyberturvallisuuskeskus kehottaa tehostamaan suojautumista",
+      "url": "https://www.traficom.fi/fi/uutiset/joulukuussa-yli-500-tietomurtoilmoitusta-traficomin-kyberturvallisuuskeskus-kehottaa-tehostamaan-suojautumista",
+      "date": "2026-12-30",
+      "keywords": "",
+      "summary": "",
+      "score": 38,
+      "topics": [
+        "Kyberturvallisuus"
+      ],
+      "tags": [
+        "tärkeä",
+        "kyberturvallisuus",
+        "tietomurto"
       ]
     },
     {
@@ -855,17 +887,17 @@
     {
       "court": "EUT",
       "source": "Unionin tuomioistuin (EUT ja unionin yleinen tuomioistuin)",
-      "title": "C-227/25 DR ja DS vastaan Euroopan vakuutus- ja lisäeläkeviranomainen (EIOPA) (tuomio)",
+      "title": "C-227/25 DR and DS v European Insurance and Occupational Pensions Authority (tuomio)",
       "url": "https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62025CJ0227",
       "date": "2026-12-10",
-      "keywords": "Muutoksenhaku – Henkilöstö – Vahingonkorvauskanne – SEUT 268 artikla ja SEUT 340 artiklan toinen kohta – Sopimussuhteen ulkopuolinen Euroopan unionin vastuu – Unionin toimielin tai laitos on laiminlyönyt henkilötietojen suojaa koskevan velvollisuutensa – Asetus (EU) 2018/1725 – Oikeusriita, joka perustuu virkamiehen tai toimihenkilön ja unionin toimielimen väliseen palvelussuhteeseen – Oikeussuojakeinot – SEUT 270 artikla – Euroopan unionin virkamiehiin sovellettavat henkilöstösäännöt – 40, 42 b, 55 a, 90 ja 91 artikla – Käsite ”henkilöstösäännöissä tarkoitettu henkilö” – Kyseisen virkamiehen ",
+      "keywords": "Appeal – Civil Service – Action for damages – Article 268 and the second paragraph of Article 340 TFEU – Non-contractual liability of the European Union – Failure of an EU institution or body to fulfil its duty to protect the personal data of its officials – Regulation (EU) 2018/1725 – Dispute originating in the employment relationship between an official or member of staff and an EU institution – Remedies – Article 270 TFEU – Staff Regulations of Officials of the European Union – Articles 40, 42b, 55a, 90 and 91 – Concept of ‘person to whom [the] Staff Regulations apply’ – Spouse of that offi",
       "summary": "ECLI:EU:C:2026:1105",
       "score": 33,
       "topics": [
         "Tietosuoja"
       ],
       "tags": [
-        "henkilötiet"
+        "personal data"
       ]
     },
     {
@@ -984,22 +1016,6 @@
       ]
     },
     {
-      "court": "Säädöskokoelma",
-      "source": "Finlex, säädöskokoelma",
-      "title": "1129/2026, Valtioneuvoston asetus automaattisesta tietojen hausta ja tietojenvaihdosta eurooppalaisessa poliisiyhteistyössä annetun lain ja henkilötietojen käsittelystä poliisitoimessa annetun lain eräiden säännösten kum",
-      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1129",
-      "date": "2026-12-07",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "henkilötiet"
-      ]
-    },
-    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Kyberturvallisuuskeskuksen viikkokatsaus – 49/2026",
@@ -1050,41 +1066,6 @@
       ]
     },
     {
-      "court": "Säädöskokoelma",
-      "source": "Finlex, säädöskokoelma",
-      "title": "1115/2026, Laki kyberturvallisuuslain 17 §:n muuttamisesta",
-      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1115",
-      "date": "2026-12-02",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Kyberturvallisuus"
-      ],
-      "tags": [
-        "kyberturvallisuus"
-      ]
-    },
-    {
-      "court": "Julkaisu",
-      "source": "eRepo (Itä-Suomen yliopisto)",
-      "title": "Datasäädös osana EU:n digi- ja datasääntelykokonaisuutta: datan jakamisvelvoite yritysten välillä",
-      "url": "https://erepo.uef.fi/handle/123456789/40548",
-      "date": "2026-12-01",
-      "keywords": "oikeustiede, lainoppi, datasäädös, datan jakaminen, data, EU-oikeus, digisääntely, datasääntely, oikeustiede, law, data, lainsäädäntö, tietosuoja, EU-oikeus, yritykset, data, legislation, data protection, EU law, enterprises, data, lagstiftning, dataskydd, EU-rätt, företag",
-      "summary": "",
-      "score": 19,
-      "topics": [
-        "Tietosuoja",
-        "Datasääntely"
-      ],
-      "tags": [
-        "tietosuoja",
-        "datasäädös",
-        "data protection"
-      ]
-    },
-    {
       "court": "Kyberturvallisuuskeskus",
       "source": "Kyberturvallisuuskeskus",
       "title": "Shibboleth OpenSAML-kirjastossa kriittinen tunnistautumisen ohittava haavoittuvuus",
@@ -1115,54 +1096,6 @@
       ],
       "tags": [
         "DSA"
-      ]
-    },
-    {
-      "court": "Säädöskokoelma",
-      "source": "Finlex, säädöskokoelma",
-      "title": "1067/2026, Laki henkilötietojen käsittelystä Tullissa annetun lain 23 §:n muuttamisesta",
-      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1067",
-      "date": "2026-11-27",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "henkilötiet"
-      ]
-    },
-    {
-      "court": "Säädöskokoelma",
-      "source": "Finlex, säädöskokoelma",
-      "title": "1066/2026, Laki henkilötietojen käsittelystä Rajavartiolaitoksessa annetun lain 35 §:n muuttamisesta",
-      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1066",
-      "date": "2026-11-27",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "henkilötiet"
-      ]
-    },
-    {
-      "court": "Säädöskokoelma",
-      "source": "Finlex, säädöskokoelma",
-      "title": "1065/2026, Laki henkilötietojen käsittelystä poliisitoimessa annetun lain 25 §:n muuttamisesta",
-      "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2026/1065",
-      "date": "2026-11-27",
-      "keywords": "",
-      "summary": "",
-      "score": 33,
-      "topics": [
-        "Tietosuoja"
-      ],
-      "tags": [
-        "henkilötiet"
       ]
     },
     {
